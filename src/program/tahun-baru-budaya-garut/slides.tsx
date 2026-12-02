@@ -272,8 +272,10 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
         <Frame>
           <p className="tbb-eyebrow">Paket Pertunjukan</p>
           <h2 className="tbb-title">Satu Paket, Semua Beres</h2>
-          <p className="tbb-lead">Investasi <strong className="font-psg-display text-[var(--tbb-gold)]">Rp{HARGA_PAKET_TAHUN_BARU.toLocaleString("id-ID")}</strong> — tim kami menyiapkan pertunjukan dari konsep sampai hari H, sehingga acara Anda tampil berkesan dan dikenal lebih luas.</p>
-          <div className="mt-[2cqw] grid grid-cols-4 gap-[1cqw]">
+          <p className="mt-[1.5cqw] font-psg-display text-[2.1cqw] font-bold uppercase tracking-[0.24em] text-[var(--tbb-text)]">Budget</p>
+          <p className="font-psg-display text-[5.2cqw] font-black leading-none text-[var(--tbb-gold)]">Rp{HARGA_PAKET_TAHUN_BARU.toLocaleString("id-ID")}</p>
+          <p className="tbb-lead !max-w-full">Tim kami menyiapkan pertunjukan dari konsep sampai hari H, sehingga acara Anda tampil berkesan dan dikenal lebih luas.</p>
+          <div className="mt-[1.5cqw] grid grid-cols-4 gap-[1cqw]">
             {ISI_PAKET_TAHUN_BARU.map((item) => (
               <div key={item.label} className="rounded-[0.8cqw] border border-[var(--tbb-gold)]/30 bg-[var(--tbb-bg-deep)]/60 p-[1.1cqw]">
                 <p className="font-psg-display text-[1.3cqw] font-bold leading-tight text-[var(--tbb-text)]">{item.judul}</p>
