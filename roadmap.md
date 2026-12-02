@@ -1,6 +1,7 @@
 # Roadmap
 
 ## Proposal Tahun Baru Budaya Garut
+- [x] Ganti lagu Jawa Barat menjadi Manuk Dadali dan cek langsung di proposal
 - [x] Busana Tari Gambyong (Jawa Tengah) diganti mengikuti foto contoh
 - [x] Busana Tari Sajojo (Papua) diganti mengikuti foto contoh
 - [x] Busana Tari Pendet (Bali) diganti mengikuti foto contoh

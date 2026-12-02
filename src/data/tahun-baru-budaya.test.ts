@@ -60,6 +60,11 @@ describe("Konsep kolaborasi Gema Budaya Nusantara untuk talent dan sanggar", () 
     expect(jawaTengah?.lagu).toBe("Lestari");
   });
 
+  it("judul lagu Jawa Barat adalah Manuk Dadali", () => {
+    const jawaBarat = PARADE_TARI_NUSANTARA.find((t) => t.wilayah === "Jawa Barat");
+    expect(jawaBarat?.lagu).toBe("Manuk Dadali");
+  });
+
   it("setiap bagian kolaborasi memiliki bahan diskusi yang lengkap", () => {
     for (const [bagian, items] of Object.entries(KONTEN_SANGGAR_TAHUN_BARU)) {
       expect(items.length, bagian).toBeGreaterThanOrEqual(3);
