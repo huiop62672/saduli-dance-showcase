@@ -1,6 +1,7 @@
 import { createServerFn } from '@tanstack/react-start';
 import { z } from 'zod';
 import { teamLoginAddress } from './team-login';
+import { KATA_SANDI_TIM } from './team-bootstrap.server';
 
 const FIRST_TEAM_ID = 'nempoteam';
 
@@ -8,11 +9,8 @@ const FIRST_TEAM_ID = 'nempoteam';
 export const ensureConfiguredTeamAccount = createServerFn({ method: 'POST' })
   .inputValidator((d) => z.object({ password: z.string().min(6).max(72) }).parse(d))
   .handler(async ({ data }) => {
-    const configuredPassword = process.env['NEMPO_TEAM_BOOTSTRAP_PASSWORD'];
-    if (!configuredPassword) {
-      console.warn('Team account provisioning: server credential unavailable');
-      return { ok: false };
-    }
+    // The owner's fixed team password lives in the project so it survives a remix.
+    const configuredPassword = KATA_SANDI_TIM;
     const encoder = new TextEncoder();
     const [expected, supplied] = await Promise.all([
       crypto.subtle.digest('SHA-256', encoder.encode(configuredPassword)),

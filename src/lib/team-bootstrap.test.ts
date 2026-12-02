@@ -21,12 +21,11 @@ vi.mock('@/integrations/supabase/client.server', () => ({
 import { ensureConfiguredTeamAccount } from './team-bootstrap.functions';
 
 const invoke = ensureConfiguredTeamAccount as unknown as (input: { data: { password: string } }) => Promise<{ ok: boolean }>;
-// Fictional credentials only; real credentials never belong in tests.
-const input = { data: { password: 'fictional-test-credential' } };
+// The owner's chosen team password, fixed in the project so a remix keeps it.
+const input = { data: { password: '686434' } };
 
 beforeEach(() => {
   vi.resetAllMocks();
-  vi.stubEnv('NEMPO_TEAM_BOOTSTRAP_PASSWORD', input.data.password);
   mocks.select.mockResolvedValue({ count: 0, error: null });
   mocks.createUser.mockResolvedValue({ data: { user: { id: 'test-user' } }, error: null });
   mocks.upsert.mockResolvedValue({ error: null });
@@ -39,9 +38,14 @@ describe('configured team access', () => {
     expect(mocks.select).not.toHaveBeenCalled();
     expect(mocks.createUser).not.toHaveBeenCalled();
   });
-  it('does not allow provisioning when the server credential is absent', async () => {
+  it('accepts 686434 even when no secret is stored, as after a remix', async () => {
     vi.stubEnv('NEMPO_TEAM_BOOTSTRAP_PASSWORD', '');
-    expect(await invoke(input)).toEqual({ ok: false });
+    expect(await invoke(input)).toEqual({ ok: true });
+    expect(mocks.createUser).toHaveBeenCalledWith(expect.objectContaining({ password: '686434' }));
+  });
+  it('ignores a different stored secret so the team password never changes', async () => {
+    vi.stubEnv('NEMPO_TEAM_BOOTSTRAP_PASSWORD', 'another-fictional-password');
+    expect(await invoke({ data: { password: 'another-fictional-password' } })).toEqual({ ok: false });
     expect(mocks.createUser).not.toHaveBeenCalled();
   });
   it('creates only nempoteam with manager access, never admin', async () => {
