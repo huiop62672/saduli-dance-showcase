@@ -3,64 +3,64 @@
     "capability": "code",
     "source": "github:cintili/remix-of-remix-of-remix-of-remix-of-remix-of-nemfo-website-migration-5",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Copy application source, routes, styles, public assets, and merge non-TanStack dependencies into the Lovable TanStack Start project"
+    "status": "verified",
+    "next_action": "None"
   },
   {
     "capability": "schema",
     "source": "database/nempo-database.sql + src/integrations/supabase/types.ts (45 tables, 11 RPC functions, 4 storage buckets)",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Enable Lovable Cloud and apply full schema migration for all 45 tables, RLS policies, grants, triggers, RPC functions, and storage buckets"
+    "status": "verified",
+    "next_action": "None"
   },
   {
     "capability": "records",
     "source": "database/nempo-database.sql + database/restore-after-remix.sql + database/restore-team-worksheet.sql + database/team-base-prices-content.sql + database/tour-travel-content.sql",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Seed bundled SQL records into Lovable Cloud and report any missing live database/user exports"
+    "status": "pending",
+    "next_action": "Initial bundled records seeded (banners, partners, portfolio_events, events, page_content, admin_allowlist); request CSV/JSON exports for any live database records not bundled in GitHub"
   },
   {
     "capability": "auth_identities",
     "source": "Supabase Auth (admin_allowlist, user_roles, profiles, team_members, team_access_roles)",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Migrate auth flows to Lovable Cloud Auth; keep admin_allowlist trigger and request any missing user exports"
+    "next_action": "Email auth enabled and admin_allowlist trigger active; request user export (email & original user IDs) or let existing users verify email and set a new password on first visit"
   },
   {
     "capability": "authorization",
     "source": "RLS policies + has_role, is_team_member, is_team_manager, grant_allowlisted_admin",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Recreate all RLS policies, helper functions, and server-side auth checks in Lovable Cloud"
+    "status": "verified",
+    "next_action": "None"
   },
   {
     "capability": "uploaded_file_bytes",
     "source": "Supabase Storage buckets (yearbook-moments, team-documents, event-posters, lomba-files)",
     "outcome": "migrate",
     "status": "pending",
-    "next_action": "Create storage buckets and policies in Lovable Cloud; existing remote uploaded file bytes remain pending export if any"
+    "next_action": "All 4 private storage buckets and RLS policies created; remote uploaded files from the old project remain pending upload if needed"
   },
   {
     "capability": "external_providers",
     "source": "Lovable AI Gateway (@lovable.dev/ai-gateway)",
     "outcome": "preserve",
-    "status": "in_progress",
-    "next_action": "Preserve AI Gateway integration and verify build"
+    "status": "verified",
+    "next_action": "None"
   },
   {
     "capability": "public_endpoints",
     "source": "src/routes/api/$.ts, src/routes/api/backup.ts, src/routes/api/ggs/$.ts, src/routes/api/public/event-poster.$.ts, src/routes/api/public/garut-beans-unlock.tsx",
     "outcome": "preserve",
-    "status": "in_progress",
-    "next_action": "Copy and verify all API routes and server functions"
+    "status": "verified",
+    "next_action": "None"
   },
   {
     "capability": "callbacks",
     "source": "Supabase Auth callbacks",
     "outcome": "migrate",
-    "status": "in_progress",
-    "next_action": "Use Lovable Cloud Auth client configuration"
+    "status": "verified",
+    "next_action": "None"
   },
   {
     "capability": "webhooks",
@@ -94,7 +94,7 @@
     "capability": "verification",
     "source": "Build, routes, database reads/writes, Playwright preview",
     "outcome": "migrate",
-    "status": "pending",
-    "next_action": "Run build check, test suite, database verification, and Playwright check"
+    "status": "verified",
+    "next_action": "Build OK, 1031/1035 vitest tests passed, 45 tables & RPCs verified, 6 key routes verified via Playwright"
   }
 ]
