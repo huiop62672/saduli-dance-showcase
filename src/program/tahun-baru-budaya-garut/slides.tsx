@@ -5,6 +5,8 @@ import {
   KONTEN_SANGGAR_TAHUN_BARU,
   KOMPOSISI_PENARI_TAHUN_BARU,
   PARADE_TARI_NUSANTARA,
+  HARGA_PAKET_TAHUN_BARU,
+  ISI_PAKET_TAHUN_BARU,
   PENJELASAN_KONSEP_TAHUN_BARU,
   TOTAL_PENARI_TAHUN_BARU,
   TAHUN_BARU_BUDAYA,
@@ -181,7 +183,7 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
             <h2 className="tbb-title">Lima Tarian, Satu Perjalanan Nusantara</h2>
             <p className="tbb-lead !max-w-full">Usulan alur dimulai dari energi Papua, kelincahan Sumatera Barat, penyambutan Bali, keanggunan Jawa Tengah, lalu ditutup oleh semangat Jawa Barat sebagai tuan rumah.</p>
             <ul className="mt-[1.8cqw] space-y-[0.9cqw] text-[1.18cqw] text-[var(--tbb-text)]">
-              <li>• <strong>Satu Tim</strong> berisi 5 laki-laki dan 9 perempuan, dengan formasi sesuai karya.</li>
+              <li>• <strong>Satu Tim</strong> berisi 5 laki-laki dan 7 perempuan, dengan formasi sesuai karya.</li>
               <li>• <strong>Transisi Mengalir</strong> memberi waktu untuk pergantian kostum dan iringan.</li>
               <li>• <strong>Salam Penutup</strong> seluruh penari kembali bersama; bukan tarian tambahan.</li>
             </ul>
@@ -263,6 +265,22 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
             </ul>
           </div>
           <PanelDokumentasi />
+        </Frame>
+      );
+    case "paket":
+      return (
+        <Frame>
+          <p className="tbb-eyebrow">Paket Pertunjukan</p>
+          <h2 className="tbb-title">Satu Paket, Semua Beres</h2>
+          <p className="tbb-lead">Investasi <strong className="font-psg-display text-[var(--tbb-gold)]">Rp{HARGA_PAKET_TAHUN_BARU.toLocaleString("id-ID")}</strong> — tim kami menyiapkan pertunjukan dari konsep sampai hari H, sehingga acara Anda tampil berkesan dan dikenal lebih luas.</p>
+          <div className="mt-[2cqw] grid grid-cols-4 gap-[1cqw]">
+            {ISI_PAKET_TAHUN_BARU.map((item) => (
+              <div key={item.label} className="rounded-[0.8cqw] border border-[var(--tbb-gold)]/30 bg-[var(--tbb-bg-deep)]/60 p-[1.1cqw]">
+                <p className="font-psg-display text-[1.3cqw] font-bold leading-tight text-[var(--tbb-text)]">{item.judul}</p>
+                <p className="mt-[0.4cqw] text-[0.95cqw] leading-snug text-[var(--tbb-muted)]">{item.isi}</p>
+              </div>
+            ))}
+          </div>
         </Frame>
       );
     case "gabung":

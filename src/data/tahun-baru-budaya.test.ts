@@ -18,7 +18,7 @@ describe("Konsep kolaborasi Gema Budaya Nusantara untuk talent dan sanggar", () 
     expect(p?.terkunci).toBe(true);
     expect(p?.dokumen).toBe("konsep");
     expect(p?.jumlahSlide).toBe(SLIDE_TAHUN_BARU.length);
-    expect(SLIDE_TAHUN_BARU.length).toBe(18);
+    expect(SLIDE_TAHUN_BARU.length).toBe(19);
     expect(RUANG_LINGKUP_TAHUN_BARU.jenis).toBe("konsep-kolaborasi");
     expect(RUANG_LINGKUP_TAHUN_BARU.bukanProposalEO).toBe(true);
     expect(RUANG_LINGKUP_TAHUN_BARU.audiens).toEqual(["talent", "sanggar"]);
@@ -39,12 +39,12 @@ describe("Konsep kolaborasi Gema Budaya Nusantara untuk talent dan sanggar", () 
     expect(KOMPOSISI_PENARI_TAHUN_BARU.lakiLaki).toBe(5);
   });
 
-  it("menetapkan 9 penari perempuan", () => {
-    expect(KOMPOSISI_PENARI_TAHUN_BARU.perempuan).toBe(9);
+  it("menetapkan 7 penari perempuan", () => {
+    expect(KOMPOSISI_PENARI_TAHUN_BARU.perempuan).toBe(7);
   });
 
-  it("menghitung satu tim berisi 14 penari", () => {
-    expect(TOTAL_PENARI_TAHUN_BARU).toBe(14);
+  it("menghitung satu tim berisi 12 penari", () => {
+    expect(TOTAL_PENARI_TAHUN_BARU).toBe(12);
   });
 
   it("memuat tepat lima tarian dari daerah yang diminta", () => {
@@ -77,5 +77,12 @@ describe("Konsep kolaborasi Gema Budaya Nusantara untuk talent dan sanggar", () 
     const pesan = url.searchParams.get("text") ?? "";
     expect(pesan).toContain("Gema Budaya Nusantara");
     expect(pesan).toContain("talent/sanggar");
+  });
+});
+
+import { HARGA_PAKET_TAHUN_BARU } from "./tahun-baru-budaya";
+describe("paket", () => {
+  it("harga paket Rp7.500.000", () => {
+    expect(HARGA_PAKET_TAHUN_BARU).toBe(7_500_000);
   });
 });

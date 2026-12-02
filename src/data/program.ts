@@ -72,7 +72,7 @@ export const PROGRAM_NEMPO: ProgramNempo[] = [
     judul: TAHUN_BARU_BUDAYA.judul,
     tagline: TAHUN_BARU_BUDAYA.tagline,
     ringkas:
-      "Konsep penampilan Saduli Ragap Present di Hotel Harmoni Garut: satu tim 14 penari (5 laki-laki dan 9 perempuan) membawakan lima tarian dari Papua, Sumatera Barat, Bali, Jawa Tengah, dan Jawa Barat, dengan transisi, kostum, iringan, dan latihan yang dibahas bersama sanggar.",
+      "Konsep penampilan Saduli Ragap Present di Hotel Harmoni Garut: satu tim 12 penari (5 laki-laki dan 7 perempuan) membawakan lima tarian dari Papua, Sumatera Barat, Bali, Jawa Tengah, dan Jawa Barat, dengan transisi, kostum, iringan, dan latihan yang dibahas bersama sanggar.",
     mitra: TAHUN_BARU_BUDAYA.mitra,
     tahun: TAHUN_BARU_BUDAYA.tahun,
     lokasi: TAHUN_BARU_BUDAYA.lokasi,
@@ -82,7 +82,7 @@ export const PROGRAM_NEMPO: ProgramNempo[] = [
     dokumen: "konsep",
     sorotan: [
       "Khusus Talent & Sanggar",
-      "14 Penari · Lima Tarian Daerah",
+      "12 Penari · Lima Tarian Daerah",
       "Proses Latihan & Kesepakatan Kreatif",
       "Rencana Lokasi Hotel Harmoni Garut",
     ],

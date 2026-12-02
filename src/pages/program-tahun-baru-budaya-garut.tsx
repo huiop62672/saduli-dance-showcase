@@ -41,7 +41,7 @@ export default function ProgramTahunBaruPage() {
 
   return (
     <Layout minimalChrome hideBottomNav>
-      <SEO title={`${TAHUN_BARU_BUDAYA.judul} | ${TAHUN_BARU_BUDAYA.penyelenggara}`} description="Konsep Saduli Ragap Present di Hotel Harmoni Garut: 5 penari laki-laki, 9 perempuan, dan lima tarian Papua, Sumatera Barat, Bali, Jawa Tengah, Jawa Barat." path="/program/tahun-baru-budaya-garut" image={TAHUN_BARU_BUDAYA.sampul} noIndex />
+      <SEO title={`${TAHUN_BARU_BUDAYA.judul} | ${TAHUN_BARU_BUDAYA.penyelenggara}`} description="Konsep Saduli Ragap Present di Hotel Harmoni Garut: 5 penari laki-laki, 7 perempuan, dan lima tarian Papua, Sumatera Barat, Bali, Jawa Tengah, Jawa Barat." path="/program/tahun-baru-budaya-garut" image={TAHUN_BARU_BUDAYA.sampul} noIndex />
       {terbuka ? (
         <Suspense fallback={<div className="tbb-deck grid min-h-[100dvh] place-items-center text-[var(--tbb-text)]">Membuka konsep…</div>}>
           <TahunBaruDeck onKunci={kunci} />

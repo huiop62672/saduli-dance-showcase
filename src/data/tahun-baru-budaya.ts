@@ -21,19 +21,19 @@ export const TAHUN_BARU_BUDAYA = {
   mitra: "Saduli Ragap Present · Konsep untuk Talent & Sanggar",
   tahun: "2026–2027",
   lokasi: "Hotel Harmoni Garut (rencana lokasi)",
-  statusUsulan: "Konsep kreatif untuk talent dan sanggar dengan 14 penari dan lima tarian daerah. Pilihan karya, pembagian penari, jadwal, lokasi, dan kebutuhan artistik dikonfirmasi bersama sanggar.",
+  statusUsulan: "Konsep kreatif untuk talent dan sanggar dengan 12 penari dan lima tarian daerah. Pilihan karya, pembagian penari, jadwal, lokasi, dan kebutuhan artistik dikonfirmasi bersama sanggar.",
   sampul: sampulPanggung,
   fotoPanggung: "/media/tahun-baru-budaya/panggung-tari-nusantara.webp",
 } as const;
 
 export const KOMPOSISI_PENARI_TAHUN_BARU = {
   lakiLaki: 5,
-  perempuan: 9,
+  perempuan: 7,
 } as const;
 
 export const TOTAL_PENARI_TAHUN_BARU = KOMPOSISI_PENARI_TAHUN_BARU.lakiLaki + KOMPOSISI_PENARI_TAHUN_BARU.perempuan;
 
-export const PENJELASAN_KONSEP_TAHUN_BARU = "Gema Budaya Nusantara menghadirkan perjalanan budaya melalui lima tarian: Papua, Sumatera Barat, Bali, Jawa Tengah, dan Jawa Barat. Sebanyak 14 penari—5 laki-laki dan 9 perempuan—menjadi satu tim yang membawakan rangkaian penampilan secara bergantian. Setiap tarian membawa karakter gerak, iringan, dan kostum daerahnya, disatukan oleh transisi yang mengalir untuk menyambut tahun baru di Hotel Harmoni Garut bersama Saduli Ragap Present.";
+export const PENJELASAN_KONSEP_TAHUN_BARU = "Gema Budaya Nusantara menghadirkan perjalanan budaya melalui lima tarian: Papua, Sumatera Barat, Bali, Jawa Tengah, dan Jawa Barat. Sebanyak 12 penari—5 laki-laki dan 7 perempuan—menjadi satu tim yang membawakan rangkaian penampilan secara bergantian. Setiap tarian membawa karakter gerak, iringan, dan kostum daerahnya, disatukan oleh transisi yang mengalir untuk menyambut tahun baru di Hotel Harmoni Garut bersama Saduli Ragap Present.";
 
 export type TariNusantara = {
   wilayah: string;
@@ -76,14 +76,14 @@ export const KONTEN_SANGGAR_TAHUN_BARU = {
     { label: "Apresiasi", judul: "Identitas Tetap Dibawa", isi: "Nama sanggar, koreografer, dan talent dibicarakan sejak awal agar atribusi karya disepakati bersama." },
   ],
   peran: [
-    { label: "Sanggar Tari", judul: "Penari & Koreografi", isi: "Menyiapkan tim 5 laki-laki dan 9 perempuan. Formasi tiap tarian mengikuti kebutuhan karya; tidak semua penari wajib tampil pada setiap bagian." },
+    { label: "Sanggar Tari", judul: "Penari & Koreografi", isi: "Menyiapkan tim 5 laki-laki dan 7 perempuan. Formasi tiap tarian mengikuti kebutuhan karya; tidak semua penari wajib tampil pada setiap bagian." },
     { label: "Talent Musik", judul: "Musik & Iringan", isi: "Mengembangkan iringan tradisional atau kolaborasi musik sesuai kebutuhan koreografi." },
     { label: "Koreografer", judul: "Penyatuan Gerak", isi: "Membantu transisi dan adegan kolaborasi tanpa mengubah pakem yang dijaga masing-masing sanggar." },
     { label: "Kreator Pendukung", judul: "Kostum, Rias & Properti", isi: "Menyiapkan detail visual yang mendukung penampilan dan tetap menghormati konteks budayanya." },
   ],
   persiapan: [
     { label: "Profil", judul: "Ceritakan Sanggar Anda", isi: "Nama sanggar, bidang seni, pengalaman, kontak penanggung jawab, dan gambaran talent yang terlibat." },
-    { label: "Penampilan", judul: "Siapkan Lima Bagian Tari", isi: "Ajukan karya untuk lima daerah yang dipilih, durasi tiap bagian, dan pembagian peran dari tim 14 penari yang sama." },
+    { label: "Penampilan", judul: "Siapkan Lima Bagian Tari", isi: "Ajukan karya untuk lima daerah yang dipilih, durasi tiap bagian, dan pembagian peran dari tim 12 penari yang sama." },
     { label: "Referensi", judul: "Tunjukkan Karakter Karya", isi: "Foto atau video penampilan dapat membantu diskusi gerak, komposisi, dan kebutuhan panggung." },
     { label: "Artistik", judul: "Sampaikan Kebutuhan", isi: "Iringan, kostum, properti, pola lantai, serta hal teknis yang penting bagi keselamatan penari." },
   ],
@@ -138,6 +138,7 @@ export type JenisSlideTahunBaru =
   | "latihan"
   | "kesepakatan"
   | "dokumentasi"
+  | "paket"
   | "gabung"
   | "penutup";
 
@@ -164,6 +165,7 @@ export const SLIDE_TAHUN_BARU: readonly MetaSlideTahunBaru[] = [
   { id: "latihan", judul: "Latihan & Penyatuan Penampilan" },
   { id: "kesepakatan", judul: "Kesepakatan Kreatif Bersama" },
   { id: "dokumentasi", judul: "Dokumentasi & Kredit Sanggar" },
+  { id: "paket", judul: "Paket Pertunjukan Rp7.500.000" },
   { id: "gabung", judul: "Siapa yang Bisa Berkolaborasi" },
   { id: "penutup", judul: "Ajakan Diskusi Kolaborasi Sanggar" },
 ] as const;
@@ -175,3 +177,16 @@ export function proposalTahunBaruWaUrl(catatan?: string): string {
   ];
   return `${NEMPO_WA_URL}?text=${encodeURIComponent(baris.join("\n"))}`;
 }
+
+/** Harga paket pertunjukan dalam rupiah. */
+export const HARGA_PAKET_TAHUN_BARU = 7_500_000;
+
+export const ISI_PAKET_TAHUN_BARU: readonly ButirKonsepSanggar[] = [
+  { label: "Penari", judul: "12 Penari Profesional", isi: "7 penari perempuan dan 5 penari laki-laki dalam satu tim." },
+  { label: "Kostum", judul: "Kostum Pertunjukan Lengkap", isi: "Busana panggung untuk setiap tarian." },
+  { label: "Konsep", judul: "Konsep Pertunjukan", isi: "Dirancang khusus untuk acara Anda." },
+  { label: "Gladi", judul: "Gladi Resik", isi: "Latihan di lokasi sebelum hari pertunjukan." },
+  { label: "Bendera", judul: "Penari Bendera", isi: "Pembuka atau penutup yang meriah." },
+  { label: "Kru", judul: "Kru Pendukung", isi: "Mendampingi tim selama acara berlangsung." },
+  { label: "Publikasi", judul: "Publikasi di Media Nempo", isi: "Instagram, TikTok, dan website @nempo.id." },
+];

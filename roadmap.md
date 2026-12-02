@@ -19,3 +19,4 @@
 ## Lain-lain
 - [ ] Publikasikan aplikasi
 - [x] Tombol preview layar penuh di proposal Tahun Baru
+- [ ] Nomor WA proposal Tahun Baru = Saduli 082128028676
