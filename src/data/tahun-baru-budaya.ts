@@ -4,7 +4,7 @@ import busanaPiring from "@/assets/tahun-baru-busana-piring.webp";
 import busanaPendet from "@/assets/tahun-baru-busana-pendet.webp";
 import busanaGambyong from "@/assets/tahun-baru-busana-gambyong.webp";
 import busanaJaipong from "@/assets/tahun-baru-busana-jaipong.webp";
-import sampulPanggung from "@/assets/tahun-baru-sampul-panggung.webp";
+import sampulPanggung from "@/assets/tahun-baru-sampul-penari.webp";
 
 /** Browser-safe creative concept for talent and traditional arts studios. */
 export const RUANG_LINGKUP_TAHUN_BARU = {

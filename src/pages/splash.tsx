@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { DotLottieReact } from "@lottiefiles/dotlottie-react";
+import nempoLogoWhite from "@/assets/nempo-bumper-logo-white.png";
 import { TandukBersinar } from "@/components/tanduk-bersinar";
 
 interface Props { onDone: () => void; }
@@ -207,9 +207,9 @@ export default function SplashScreen({ onDone }: Props) {
             width: "100%", maxWidth: 380, paddingInline: 8,
             animation: "splFloat 4s ease-in-out infinite 1.2s",
           }}>
-            <DotLottieReact
-              src="https://lottie.host/0c3db08c-4d59-4066-90e8-b90b1923ca15/8qd1xzWa5j.lottie"
-              loop autoplay
+            <img
+              src={nempoLogoWhite}
+              alt="Logo Nempo"
               style={{ width: "100%", height: "var(--spl-lottie)", objectFit: "contain" }}
             />
           </div>
