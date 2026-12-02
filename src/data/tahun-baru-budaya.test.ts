@@ -55,6 +55,11 @@ describe("Konsep kolaborasi Gema Budaya Nusantara untuk talent dan sanggar", () 
     expect(PARADE_TARI_NUSANTARA.every((t) => t.usulan)).toBe(true);
   });
 
+  it("judul lagu Jawa Tengah adalah Lestari", () => {
+    const jawaTengah = PARADE_TARI_NUSANTARA.find((t) => t.wilayah === "Jawa Tengah");
+    expect(jawaTengah?.lagu).toBe("Lestari");
+  });
+
   it("setiap bagian kolaborasi memiliki bahan diskusi yang lengkap", () => {
     for (const [bagian, items] of Object.entries(KONTEN_SANGGAR_TAHUN_BARU)) {
       expect(items.length, bagian).toBeGreaterThanOrEqual(3);
