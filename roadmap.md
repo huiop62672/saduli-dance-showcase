@@ -11,3 +11,5 @@
 - [x] Busana Bali (Pendet)
 - [ ] Busana Jawa Barat (Jaipong)
 - [ ] Busana Sumatera Barat (Piring)
+
+- [ ] Ganti latar slide proposal Tahun Baru dari motif batik menjadi hijau tirai (permintaan pengguna saat melihat halaman)
