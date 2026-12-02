@@ -11,14 +11,12 @@ const TOTAL = SLIDE_TAHUN_BARU.length;
 export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }) {
   const [index, setIndex] = useState(0);
   const [layarPenuh, setLayarPenuh] = useState(false);
-  const [bisaLayarPenuh, setBisaLayarPenuh] = useState(false);
   const wadah = useRef<HTMLDivElement>(null);
   const sentuh = useRef<{ x: number; y: number } | null>(null);
 
   const geser = useCallback((arah: number) => setIndex((i) => geserSlideProgram(i, arah, TOTAL)), []);
 
   useEffect(() => {
-    setBisaLayarPenuh(typeof document !== "undefined" && !!document.documentElement.requestFullscreen);
     const ubah = () => setLayarPenuh(document.fullscreenElement === wadah.current);
     document.addEventListener("fullscreenchange", ubah);
     return () => document.removeEventListener("fullscreenchange", ubah);
@@ -41,16 +39,27 @@ export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }
     return () => window.removeEventListener("keydown", tekan);
   }, [geser]);
 
+  const [layarSemu, setLayarSemu] = useState(false);
   const toggleLayarPenuh = () => {
-    if (document.fullscreenElement) void document.exitFullscreen();
-    else void wadah.current?.requestFullscreen?.();
+    if (document.fullscreenElement) { void document.exitFullscreen(); return; }
+    if (layarSemu) { setLayarSemu(false); return; }
+    const el = wadah.current;
+    if (el?.requestFullscreen) el.requestFullscreen().catch(() => setLayarSemu(true));
+    else setLayarSemu(true);
   };
+  useEffect(() => {
+    if (!layarSemu) return;
+    const esc = (e: KeyboardEvent) => { if (e.key === "Escape") setLayarSemu(false); };
+    window.addEventListener("keydown", esc);
+    return () => window.removeEventListener("keydown", esc);
+  }, [layarSemu]);
+  const modePenuh = layarPenuh || layarSemu;
 
   const slide = SLIDE_TAHUN_BARU[index];
   if (!slide) return null;
 
   return (
-    <div ref={wadah} className="tbb-deck psg-deck -mb-20 min-h-[100dvh] px-3 pb-4 pt-3 sm:px-6 lg:mb-0">
+    <div ref={wadah} className={`tbb-deck psg-deck -mb-20 min-h-[100dvh] px-3 pb-4 pt-3 sm:px-6 lg:mb-0 ${layarSemu ? "psg-deck-penuh" : ""}`}>
       <div className="psg-chrome mx-auto mb-3 flex max-w-[1600px] items-center gap-2 sm:gap-3">
         <Link href="/program" className="inline-flex items-center gap-1 rounded-full border border-[var(--tbb-border)] px-3 py-2 text-xs font-semibold text-[var(--tbb-text)]/85 hover:bg-[var(--tbb-surface)]">
           <ChevronLeft className="h-4 w-4" /> Program
@@ -59,9 +68,9 @@ export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }
           <p className="truncate font-psg-display text-sm font-bold text-[var(--tbb-gold)] sm:text-base">{TAHUN_BARU_BUDAYA.judul}</p>
           <p className="truncate text-[11px] text-[var(--tbb-muted)]">Konsep Kolaborasi Talent & Sanggar · Hotel Harmoni Garut · Saduli Ragap Present</p>
         </div>
-        {bisaLayarPenuh && (
-          <Button variant="ghost" type="button" aria-label={layarPenuh ? "Keluar layar penuh" : "Layar penuh"} title="Layar penuh" onClick={toggleLayarPenuh} className="inline-flex items-center gap-1.5 rounded-full border border-[var(--tbb-border)] px-3 py-2 text-xs font-semibold text-[var(--tbb-text)]">
-            {layarPenuh ? <Minimize2 className="h-4 w-4" /> : <Maximize2 className="h-4 w-4" />}
+        {(
+          <Button variant="ghost" type="button" aria-label="Layar penuh" title="Layar penuh" onClick={toggleLayarPenuh} className="inline-flex items-center gap-1.5 rounded-full border border-[var(--tbb-border)] px-3 py-2 text-xs font-semibold text-[var(--tbb-text)]">
+            <Maximize2 className="h-4 w-4" />
             <span className="hidden sm:inline">Layar penuh</span>
           </Button>
         )}
@@ -70,6 +79,11 @@ export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }
         </Button>
       </div>
 
+      {modePenuh && (
+          <Button variant="ghost" type="button" aria-label="Keluar layar penuh" title="Keluar layar penuh" style={{ position: "fixed", top: 16, right: 16 }} onClick={toggleLayarPenuh} className="fixed right-4 top-4 z-[200] grid h-11 w-11 place-items-center rounded-full border border-[var(--tbb-gold)] bg-[var(--tbb-bg-deep)] p-0 text-[var(--tbb-gold)]">
+              <Minimize2 className="h-4 w-4" />
+            </Button>
+      )}
       <div
         className="psg-stage tbb-stage"
         data-no-deer
@@ -85,13 +99,13 @@ export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }
           const dx = t.clientX - awal.x;
           if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(t.clientY - awal.y)) geser(dx < 0 ? 1 : -1);
         }}
-        onDoubleClick={() => bisaLayarPenuh && toggleLayarPenuh()}
+        onDoubleClick={toggleLayarPenuh}
         role="region"
         aria-roledescription="slide"
         aria-label={`Slide ${index + 1} dari ${TOTAL}: ${slide.judul}`}
       >
         <SlideTahunBaru id={slide.id} />
-        {layarPenuh && (
+        {modePenuh && (
           <>
             <Button variant="ghost" type="button" aria-label="Slide sebelumnya" disabled={index === 0} onClick={() => geser(-1)} className="absolute inset-y-0 left-0 z-[60] h-full w-[15%] cursor-w-resize" />
             <Button variant="ghost" type="button" aria-label="Slide berikutnya" disabled={index === TOTAL - 1} onClick={() => geser(1)} className="absolute inset-y-0 right-0 z-[60] h-full w-[15%] cursor-e-resize" />

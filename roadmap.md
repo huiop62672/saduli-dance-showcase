@@ -18,3 +18,4 @@
 
 ## Lain-lain
 - [ ] Publikasikan aplikasi
+- [x] Tombol preview layar penuh di proposal Tahun Baru

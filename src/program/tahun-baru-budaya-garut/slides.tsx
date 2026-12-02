@@ -1,3 +1,4 @@
+import { Award, Camera, Video } from "lucide-react";
 import type { ReactNode } from "react";
 import latarMewah from "@/assets/tahun-baru-latar-mewah.webp";
 import {
@@ -23,6 +24,64 @@ function Frame({ children, foto, shade = "left" }: { children: ReactNode; foto?:
         <span>Gema Budaya Nusantara · Konsep Kolaborasi Talent & Sanggar · Saduli Ragap Present</span>
       </footer>
     </div>
+  );
+}
+
+function PanelKanan({ children }: { children: ReactNode }) {
+  return (
+    <div className="absolute right-[5%] top-1/2 z-10 w-[34%] -translate-y-1/2 rounded-[1.4cqw] border border-[var(--tbb-gold)]/45 bg-[var(--tbb-bg-deep)]/55 p-[2cqw] shadow-[0_0_4cqw_rgba(216,180,95,0.18)] backdrop-blur-sm">
+      <div className="pointer-events-none absolute inset-[0.6cqw] rounded-[1cqw] border border-[var(--tbb-gold)]/20" />
+      {children}
+    </div>
+  );
+}
+
+function AlurTari() {
+  return (
+    <PanelKanan>
+      <p className="mb-[1.2cqw] text-center text-[0.95cqw] font-semibold uppercase tracking-[0.3em] text-[var(--tbb-gold)]">Alur Pertunjukan</p>
+      <ol className="relative space-y-[1cqw]">
+        <span className="absolute bottom-[1.4cqw] left-[1.4cqw] top-[1.4cqw] w-px bg-gradient-to-b from-[var(--tbb-gold)]/10 via-[var(--tbb-gold)]/70 to-[var(--tbb-gold)]/10" />
+        {PARADE_TARI_NUSANTARA.map((t, i) => (
+          <li key={t.wilayah} className="relative flex items-center gap-[1.2cqw]">
+            <span className="grid h-[2.8cqw] w-[2.8cqw] shrink-0 place-items-center rounded-full border border-[var(--tbb-gold)] bg-[var(--tbb-bg-deep)] font-psg-display text-[1.2cqw] font-bold text-[var(--tbb-gold)]">{i + 1}</span>
+            <span className="min-w-0">
+              <span className="block truncate font-psg-display text-[1.35cqw] font-bold text-[var(--tbb-text)]">{t.tarian}</span>
+              <span className="block text-[0.95cqw] text-[var(--tbb-muted)]">{t.wilayah}</span>
+            </span>
+          </li>
+        ))}
+        <li className="relative flex items-center gap-[1.2cqw]">
+          <span className="grid h-[2.8cqw] w-[2.8cqw] shrink-0 place-items-center rounded-full bg-[var(--tbb-gold)] text-[1.3cqw] text-[var(--tbb-bg-deep)]">✦</span>
+          <span className="font-psg-display text-[1.35cqw] font-bold text-[var(--tbb-gold)]">Salam Penutup Bersama</span>
+        </li>
+      </ol>
+    </PanelKanan>
+  );
+}
+
+function PanelDokumentasi() {
+  const butir = [
+    { Ikon: Camera, judul: "Foto Panggung", isi: "Momen tiap tarian" },
+    { Ikon: Video, judul: "Rekaman Video", isi: "Dengan persetujuan sanggar" },
+    { Ikon: Award, judul: "Kredit Kreator", isi: "Nama sanggar & koreografer" },
+  ];
+  return (
+    <PanelKanan>
+      <p className="mb-[1.4cqw] text-center text-[0.95cqw] font-semibold uppercase tracking-[0.3em] text-[var(--tbb-gold)]">Jejak Karya</p>
+      <div className="space-y-[1.1cqw]">
+        {butir.map(({ Ikon, judul, isi }) => (
+          <div key={judul} className="flex items-center gap-[1.3cqw] rounded-[0.8cqw] border border-[var(--tbb-gold)]/25 bg-[var(--tbb-gold)]/5 p-[1cqw]">
+            <span className="grid h-[3.2cqw] w-[3.2cqw] shrink-0 place-items-center rounded-full border border-[var(--tbb-gold)]/70 text-[var(--tbb-gold)]"><Ikon className="h-[1.6cqw] w-[1.6cqw]" /></span>
+            <span className="min-w-0">
+              <span className="block font-psg-display text-[1.35cqw] font-bold text-[var(--tbb-text)]">{judul}</span>
+              <span className="block text-[0.95cqw] text-[var(--tbb-muted)]">{isi}</span>
+            </span>
+          </div>
+        ))}
+      </div>
+      <p className="mt-[1.4cqw] text-center font-psg-display text-[1.1cqw] italic text-[var(--tbb-gold)]/85">“Karya dikenal bersama namanya.”</p>
+    </PanelKanan>
   );
 }
 
@@ -127,6 +186,7 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
               <li>• <strong>Salam Penutup</strong> seluruh penari kembali bersama; bukan tarian tambahan.</li>
             </ul>
           </div>
+          <AlurTari />
         </Frame>
       );
     case "tari-papua": return <SlideParadeTari tari={PARADE_TARI_NUSANTARA[0]} />;
@@ -202,6 +262,7 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
               ))}
             </ul>
           </div>
+          <PanelDokumentasi />
         </Frame>
       );
     case "gabung":

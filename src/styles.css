@@ -2772,3 +2772,8 @@ html, body, #root {
 @media (prefers-reduced-motion: reduce) { .rb-mitra-kartu { animation: none; } }
 
 @media (prefers-reduced-motion: reduce) { .rb-produk { animation: none; } .rb-produk-foto { transition: none; } .rb-produk:hover .rb-produk-foto { transform: none; } }
+.psg-deck-penuh { position: fixed; inset: 0; z-index: 100; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.psg-deck-penuh .psg-stage { width: min(100vw, calc(100dvh * 16 / 9)); border-radius: 0; box-shadow: none; }
+.psg-deck-penuh .psg-chrome { display: none; }
+.psg-deck:fullscreen, .psg-deck-penuh { padding: 0 !important; margin: 0 !important; align-items: center; }
+.psg-deck:fullscreen .psg-stage, .psg-deck-penuh .psg-stage { margin: 0 auto; max-width: none; flex: none; }
