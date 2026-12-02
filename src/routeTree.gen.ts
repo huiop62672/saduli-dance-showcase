@@ -41,6 +41,7 @@ import { Route as CmsIndexRouteImport } from './routes/cms.index'
 import { Route as CmsSplatRouteImport } from './routes/cms.$'
 import { Route as GarutBeansSplatRouteImport } from './routes/garut-beans.$'
 import { Route as GgsHairStudioSplatRouteImport } from './routes/ggs-hair-studio.$'
+import { Route as ProgramIndexRouteImport } from './routes/program.index'
 import { Route as ProgramPasarSeniGarutRouteImport } from './routes/program.pasar-seni-garut'
 import { Route as ProgramTahunBaruBudayaGarutRouteImport } from './routes/program.tahun-baru-budaya-garut'
 import { Route as RaksaBumiProgramIdRouteImport } from './routes/raksa-bumi_.$programId'
@@ -55,6 +56,7 @@ import { Route as RaksaBumiRancangRouteImport } from './routes/raksa-bumi_.ranca
 import { Route as RaksaBumiTentangRouteImport } from './routes/raksa-bumi_.tentang'
 import { Route as RaksaBumiTitikSampahRouteImport } from './routes/raksa-bumi_.titik-sampah'
 import { Route as TourTravelKlienRouteImport } from './routes/tour-travel.klien'
+import { Route as YearBookIndexRouteImport } from './routes/year-book.index'
 import { Route as YearBookEventRouteImport } from './routes/year-book.event'
 import { Route as YearBookGengGrupRouteImport } from './routes/year-book.geng-grup'
 import { Route as YearBookKomunitasRouteImport } from './routes/year-book.komunitas'
@@ -237,6 +239,11 @@ const GgsHairStudioSplatRoute = GgsHairStudioSplatRouteImport.update({
   path: '/$',
   getParentRoute: () => GgsHairStudioRoute,
 } as any)
+const ProgramIndexRoute = ProgramIndexRouteImport.update({
+  id: '/program/',
+  path: '/program/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ProgramPasarSeniGarutRoute = ProgramPasarSeniGarutRouteImport.update({
   id: '/program/pasar-seni-garut',
   path: '/program/pasar-seni-garut',
@@ -307,6 +314,11 @@ const TourTravelKlienRoute = TourTravelKlienRouteImport.update({
   id: '/klien',
   path: '/klien',
   getParentRoute: () => TourTravelRoute,
+} as any)
+const YearBookIndexRoute = YearBookIndexRouteImport.update({
+  id: '/year-book/',
+  path: '/year-book/',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const YearBookEventRoute = YearBookEventRouteImport.update({
   id: '/year-book/event',
@@ -481,6 +493,8 @@ export interface FileRoutesByFullPath {
   '/year-book/ucapan-spesial': typeof YearBookUcapanSpesialRoute
   '/admin/': typeof AdminIndexRoute
   '/cms/': typeof CmsIndexRoute
+  '/program/': typeof ProgramIndexRoute
+  '/year-book/': typeof YearBookIndexRoute
   '/api/ggs/$': typeof ApiGgsSplatRoute
   '/api/public/garut-beans-unlock': typeof ApiPublicGarutBeansUnlockRoute
   '/wedding-invitation/tema/biru-taman': typeof WeddingInvitationTemaBiruTamanRoute
@@ -550,6 +564,8 @@ export interface FileRoutesByTo {
   '/year-book/ucapan-spesial': typeof YearBookUcapanSpesialRoute
   '/admin': typeof AdminIndexRoute
   '/cms': typeof CmsIndexRoute
+  '/program': typeof ProgramIndexRoute
+  '/year-book': typeof YearBookIndexRoute
   '/api/ggs/$': typeof ApiGgsSplatRoute
   '/api/public/garut-beans-unlock': typeof ApiPublicGarutBeansUnlockRoute
   '/wedding-invitation/tema/biru-taman': typeof WeddingInvitationTemaBiruTamanRoute
@@ -620,6 +636,8 @@ export interface FileRoutesById {
   '/year-book/ucapan-spesial': typeof YearBookUcapanSpesialRoute
   '/admin/': typeof AdminIndexRoute
   '/cms/': typeof CmsIndexRoute
+  '/program/': typeof ProgramIndexRoute
+  '/year-book/': typeof YearBookIndexRoute
   '/api/ggs/$': typeof ApiGgsSplatRoute
   '/api/public/garut-beans-unlock': typeof ApiPublicGarutBeansUnlockRoute
   '/wedding-invitation/tema/biru-taman': typeof WeddingInvitationTemaBiruTamanRoute
@@ -691,6 +709,8 @@ export interface FileRouteTypes {
     | '/year-book/ucapan-spesial'
     | '/admin/'
     | '/cms/'
+    | '/program/'
+    | '/year-book/'
     | '/api/ggs/$'
     | '/api/public/garut-beans-unlock'
     | '/wedding-invitation/tema/biru-taman'
@@ -760,6 +780,8 @@ export interface FileRouteTypes {
     | '/year-book/ucapan-spesial'
     | '/admin'
     | '/cms'
+    | '/program'
+    | '/year-book'
     | '/api/ggs/$'
     | '/api/public/garut-beans-unlock'
     | '/wedding-invitation/tema/biru-taman'
@@ -829,6 +851,8 @@ export interface FileRouteTypes {
     | '/year-book/ucapan-spesial'
     | '/admin/'
     | '/cms/'
+    | '/program/'
+    | '/year-book/'
     | '/api/ggs/$'
     | '/api/public/garut-beans-unlock'
     | '/wedding-invitation/tema/biru-taman'
@@ -896,6 +920,8 @@ export interface RootRouteChildren {
   YearBookUcapanSpesialRoute: typeof YearBookUcapanSpesialRoute
   AdminIndexRoute: typeof AdminIndexRoute
   CmsIndexRoute: typeof CmsIndexRoute
+  ProgramIndexRoute: typeof ProgramIndexRoute
+  YearBookIndexRoute: typeof YearBookIndexRoute
   ApiGgsSplatRoute: typeof ApiGgsSplatRoute
   ApiPublicGarutBeansUnlockRoute: typeof ApiPublicGarutBeansUnlockRoute
   ApiPublicEventPosterSplatRoute: typeof ApiPublicEventPosterSplatRoute
@@ -1127,6 +1153,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof GgsHairStudioSplatRouteImport
       parentRoute: typeof GgsHairStudioRoute
     }
+    '/program/': {
+      id: '/program/'
+      path: '/program'
+      fullPath: '/program/'
+      preLoaderRoute: typeof ProgramIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/program/pasar-seni-garut': {
       id: '/program/pasar-seni-garut'
       path: '/program/pasar-seni-garut'
@@ -1224,6 +1257,13 @@ declare module '@tanstack/react-router' {
       fullPath: '/tour-travel/klien'
       preLoaderRoute: typeof TourTravelKlienRouteImport
       parentRoute: typeof TourTravelRoute
+    }
+    '/year-book/': {
+      id: '/year-book/'
+      path: '/year-book'
+      fullPath: '/year-book/'
+      preLoaderRoute: typeof YearBookIndexRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/year-book/event': {
       id: '/year-book/event'
@@ -1502,6 +1542,8 @@ const rootRouteChildren: RootRouteChildren = {
   YearBookUcapanSpesialRoute: YearBookUcapanSpesialRoute,
   AdminIndexRoute: AdminIndexRoute,
   CmsIndexRoute: CmsIndexRoute,
+  ProgramIndexRoute: ProgramIndexRoute,
+  YearBookIndexRoute: YearBookIndexRoute,
   ApiGgsSplatRoute: ApiGgsSplatRoute,
   ApiPublicGarutBeansUnlockRoute: ApiPublicGarutBeansUnlockRoute,
   ApiPublicEventPosterSplatRoute: ApiPublicEventPosterSplatRoute,
