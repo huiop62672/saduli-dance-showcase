@@ -1,6 +1,9 @@
 # Roadmap
 
 ## Proposal Tahun Baru Budaya Garut
+- [x] Sederhanakan kontak penutup agar tidak berulang
+- [x] Rapikan bentuk tombol Hubungi Kami agar profesional
+- [x] Ganti tulisan Proposal menjadi Konsep pada halaman Tahun Baru
 - [x] Perhalus penutup sebagai penawaran penampilan dan konsep untuk klien
 - [x] Hapus slide Dokumentasi & Atribusi, pertahankan publikasi dalam paket
 - [x] Hapus slide Kesepakatan Kreatif

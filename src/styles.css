@@ -2292,6 +2292,25 @@ html, body, #root {
 .tbb-title { font-family: var(--font-psg-display); font-size: 3.3cqw; line-height: 1.16; font-weight: 800; color: var(--tbb-text); margin-top: 0.9cqw; text-wrap: balance; }
 .tbb-cover-title { font-family: var(--font-psg-display); font-size: 4.8cqw; line-height: 1.06; font-weight: 900; color: var(--tbb-text); max-width: 78%; }
 .tbb-lead { font-size: 1.32cqw; line-height: 1.6; color: var(--tbb-muted); margin-top: 1.2cqw; max-width: 85%; }
+.tbb-contact-button {
+  height: 4.2cqw;
+  min-height: 0;
+  flex-shrink: 0;
+  gap: 0.8cqw;
+  padding: 0 1.6cqw;
+  border: 1px solid var(--tbb-gold);
+  border-radius: min(6px, 0.45cqw);
+  background: var(--tbb-gold);
+  color: var(--tbb-bg-deep);
+  font-size: 1.25cqw;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0;
+  text-shadow: none;
+}
+.tbb-contact-button:hover { background: var(--tbb-gold-deep); }
+.tbb-contact-button svg { width: 1.5cqw; height: 1.5cqw; }
+.tbb-contact-button:focus-visible { outline: 2px solid var(--tbb-text); outline-offset: 3px; }
 .tbb-content-grid { display: grid; gap: 1.8cqw; margin-top: 2.4cqw; align-items: stretch; }
 .tbb-card { border: 0; background: linear-gradient(160deg, color-mix(in srgb, var(--tbb-surface) 94%, transparent) 0%, color-mix(in srgb, var(--tbb-bg-deep) 92%, transparent) 100%); border-radius: min(10px, 0.8cqw); padding: 1.6cqw 1.7cqw; min-width: 0; box-shadow: 0 16px 38px -26px rgba(0, 0, 0, 0.85); }
 .tbb-card-label { font-size: 0.98cqw; font-weight: 700; color: var(--tbb-gold); letter-spacing: 0.1em; text-transform: uppercase; }

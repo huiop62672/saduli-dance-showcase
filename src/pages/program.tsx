@@ -11,7 +11,7 @@ function InfoProgram({ p }: { p: ProgramNempo }) {
     { Icon: MapPin, label: "Lokasi", value: p.lokasi },
     p.tautanWeb
       ? { Icon: Globe, label: "Isi", value: p.jenis ?? "Situs web" }
-      : { Icon: Presentation, label: "Isi", value: p.dokumen === "konsep" ? "Konsep sanggar" : `${p.jumlahSlide} slide` },
+      : { Icon: Presentation, label: "Isi", value: p.dokumen === "konsep" ? "Konsep pertunjukan" : `${p.jumlahSlide} slide` },
   ];
   return (
     <dl className="grid grid-cols-3 gap-2">

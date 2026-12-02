@@ -79,7 +79,7 @@ export const PROGRAM_NEMPO: ProgramNempo[] = [
     sampul: TAHUN_BARU_BUDAYA.sampul,
     jumlahSlide: SLIDE_TAHUN_BARU.length,
     terkunci: true,
-    dokumen: "proposal",
+    dokumen: "konsep",
     sorotan: [
       "Paket Pertunjukan untuk Acara Anda",
       "12 Penari · Lima Tarian Daerah",

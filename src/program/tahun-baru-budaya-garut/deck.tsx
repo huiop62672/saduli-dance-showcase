@@ -66,7 +66,7 @@ export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }
         </Link>
         <div className="min-w-0 flex-1">
           <p className="truncate font-psg-display text-sm font-bold text-[var(--tbb-gold)] sm:text-base">{TAHUN_BARU_BUDAYA.judul}</p>
-          <p className="truncate text-[11px] text-[var(--tbb-muted)]">Proposal Pertunjukan · Hotel Harmoni Garut · Saduli Ragap Present</p>
+          <p className="truncate text-[11px] text-[var(--tbb-muted)]">Konsep Pertunjukan · Hotel Harmoni Garut · Saduli Ragap Present</p>
         </div>
         {(
           <Button variant="ghost" type="button" aria-label="Layar penuh" title="Layar penuh" onClick={toggleLayarPenuh} className="inline-flex items-center gap-1.5 rounded-full border border-[var(--tbb-border)] px-3 py-2 text-xs font-semibold text-[var(--tbb-text)]">
@@ -134,11 +134,11 @@ export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }
           <ChevronRight className="h-5 w-5" />
         </Button>
       </div>
-      <div className="psg-chrome mx-auto mt-3 flex max-w-[1600px] justify-center">
+      {slide.id !== "penutup" && <div className="psg-chrome mx-auto mt-3 flex max-w-[1600px] justify-center">
         <Button asChild variant="link" className="h-auto text-sm text-[var(--tbb-gold)]">
           <a href={proposalTahunBaruWaUrl()} target="_blank" rel="noopener noreferrer">WhatsApp Saduli · {WHATSAPP_SADULI_TAHUN_BARU.nomor}</a>
         </Button>
-      </div>
+      </div>}
     </div>
   );
 }

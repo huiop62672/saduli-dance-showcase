@@ -13,11 +13,11 @@ import {
 } from "./tahun-baru-budaya";
 
 describe("Penawaran pertunjukan Gema Budaya Nusantara untuk klien", () => {
-  it("terdaftar sebagai proposal pertunjukan untuk klien dengan jumlah slide sesuai dek", () => {
+  it("terdaftar sebagai konsep pertunjukan untuk klien dengan jumlah slide sesuai dek", () => {
     const p = cariProgram(TAHUN_BARU_BUDAYA.slug);
     expect(p).toBeDefined();
     expect(p?.terkunci).toBe(true);
-    expect(p?.dokumen).toBe("proposal");
+    expect(p?.dokumen).toBe("konsep");
     expect(p?.jumlahSlide).toBe(SLIDE_TAHUN_BARU.length);
     expect(SLIDE_TAHUN_BARU.length).toBe(14);
     expect(RUANG_LINGKUP_TAHUN_BARU.jenis).toBe("penawaran-pertunjukan");

@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { ArrowUpRight, MessageCircle } from "lucide-react";
 import type { ReactNode } from "react";
 import latarMewah from "@/assets/tahun-baru-latar-mewah.webp";
 import {
@@ -17,7 +18,7 @@ import {
   type TariNusantara,
 } from "@/data/tahun-baru-budaya";
 
-function Frame({ children, foto, shade = "left" }: { children: ReactNode; foto?: string; shade?: "left" | "cover" | "content" }) {
+function Frame({ children, foto, shade = "left", tampilkanKontak = true }: { children: ReactNode; foto?: string; shade?: "left" | "cover" | "content"; tampilkanKontak?: boolean }) {
   return (
     <div className={`tbb-slide ${foto ? "tbb-slide-photo" : "tbb-slide-editorial"}`}>
       <img src={foto ?? latarMewah} alt="" className="tbb-photo" />
@@ -25,7 +26,7 @@ function Frame({ children, foto, shade = "left" }: { children: ReactNode; foto?:
       <div className="tbb-body">{children}</div>
       <footer className="tbb-footer z-10">
         <span>Gema Budaya Nusantara · Saduli Ragap Present</span>
-        <a href={proposalTahunBaruWaUrl()} target="_blank" rel="noopener noreferrer" className="shrink-0 font-bold text-[var(--tbb-gold)]">WA Saduli · {WHATSAPP_SADULI_TAHUN_BARU.nomor}</a>
+        {tampilkanKontak && <a href={proposalTahunBaruWaUrl()} target="_blank" rel="noopener noreferrer" className="shrink-0 font-bold text-[var(--tbb-gold)]">WA Saduli · {WHATSAPP_SADULI_TAHUN_BARU.nomor}</a>}
       </footer>
     </div>
   );
@@ -103,16 +104,17 @@ function SlideParadeTari({ tari }: { tari: TariNusantara | undefined }) {
   );
 }
 
-function TombolPemesanan() {
+function TombolPemesanan({ label = "Hubungi Kami" }: { label?: string }) {
   return (
-    <Button asChild className="h-auto rounded-full bg-[var(--tbb-gold)] px-[2.2cqw] py-[1cqw] text-[1.2cqw] font-bold text-[var(--tbb-bg)]">
+    <Button asChild variant="ghost" className="tbb-contact-button no-default-hover-elevate no-default-active-elevate">
     <a
       href={proposalTahunBaruWaUrl()}
       target="_blank"
       rel="noopener noreferrer"
-      className="inline-flex items-center rounded-full bg-[var(--tbb-gold)] px-[2.2cqw] py-[1cqw] text-[1.2cqw] font-bold text-[var(--tbb-bg)] transition hover:brightness-110"
     >
-      Hubungi Saduli · {WHATSAPP_SADULI_TAHUN_BARU.nomor}
+      <MessageCircle aria-hidden="true" />
+      {label}
+      <ArrowUpRight aria-hidden="true" />
     </a>
     </Button>
   );
@@ -130,7 +132,7 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
             <div className="mt-[1.8cqw] flex flex-wrap gap-[1.8cqw] text-[1.08cqw] text-[var(--tbb-text)]/90">
               <span>{TOTAL_PENARI_TAHUN_BARU} penari · {KOMPOSISI_PENARI_TAHUN_BARU.lakiLaki} laki-laki · {KOMPOSISI_PENARI_TAHUN_BARU.perempuan} perempuan · Lima tarian daerah</span>
               <span>·</span>
-              <span>{TAHUN_BARU_BUDAYA.lokasi} · Proposal pertunjukan</span>
+              <span>{TAHUN_BARU_BUDAYA.lokasi} · Konsep pertunjukan</span>
             </div>
           </div>
         </Frame>
@@ -223,14 +225,13 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
       );
     case "penutup":
       return (
-        <Frame foto={TAHUN_BARU_BUDAYA.sampul} shade="content">
+        <Frame foto={TAHUN_BARU_BUDAYA.sampul} shade="content" tampilkanKontak={false}>
           <div className="my-auto max-w-[74%]">
-            <p className="tbb-eyebrow">Hubungi Kami</p>
+            <p className="tbb-eyebrow">Terima Kasih</p>
             <h2 className="tbb-cover-title mt-[0.6cqw]">Hadirkan Pesona Nusantara di Acara Anda</h2>
             <p className="tbb-lead mt-[1.2cqw] !max-w-full">Terima kasih atas kesempatan untuk menyampaikan penawaran ini. Saduli Ragap Present siap menghadirkan konsep dan penampilan budaya yang berkesan bagi tamu Anda. Kami menantikan kesempatan untuk menjadi bagian dari perayaan tahun baru Anda.</p>
-            <div className="mt-[2.2cqw] flex flex-wrap items-center gap-[1.4cqw]">
-              <TombolPemesanan />
-              <span className="font-psg-display text-[2.6cqw] font-bold text-[var(--tbb-gold)]">WhatsApp Saduli · {WHATSAPP_SADULI_TAHUN_BARU.nomor}</span>
+            <div className="mt-[2.2cqw]">
+              <TombolPemesanan label={`Saduli · ${WHATSAPP_SADULI_TAHUN_BARU.nomor}`} />
             </div>
           </div>
         </Frame>
