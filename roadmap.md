@@ -8,3 +8,6 @@
 - [ ] Ganti kata sandi Nempo Team menjadi angka saja: 686434 (sama pola dengan proposal)
 - [ ] Tambahkan tombol unduh backup di Nempo Team yang mengambil seluruh data frontend dan backend
 - [ ] Verifikasi tampilan sampul di halaman `/program` dan `/program/tahun-baru-budaya-garut` lewat Playwright- [ ] Pasang foto sampul asli dari pengguna di proposal Tahun Baru Budaya Garut (menunggu file; unggahan belum terbaca)
+- [x] Busana Bali (Pendet)
+- [ ] Busana Jawa Barat (Jaipong)
+- [ ] Busana Sumatera Barat (Piring)
