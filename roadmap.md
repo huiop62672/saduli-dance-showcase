@@ -35,3 +35,4 @@
 - [ ] Publikasikan aplikasi
 - [x] Tombol preview layar penuh di proposal Tahun Baru
 - [x] Nomor WA proposal Tahun Baru = Saduli 082128028676
+- [x] PDF konsep Tahun Baru: pakai versi kualitas penuh (sekitar 18 MB)
