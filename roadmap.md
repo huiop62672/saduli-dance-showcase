@@ -1,17 +1,20 @@
 # Roadmap
 
-- [x] Pastikan rute `/program` bisa dibuka tanpa 404 (sudah terverifikasi 200 di menu & akses langsung)
-- [ ] Perbarui dan perbaiki aset sampul proposal Tahun Baru Budaya Garut (`tahun-baru-sampul-panggung.webp`) dan latar slide yang sebelumnya 404 dari proyek lama
-- [ ] Periksa dan perbaiki aset busana tari di deck Tahun Baru Budaya Garut jika masih 404
-- [x] Ganti busana pada gambar AI Tari Gambyong (Jawa Tengah) menjadi seperti contoh foto pengguna: kemben hijau zamrud berprada emas, sampur merah, perhiasan emas, sanggul bunga merah
-- [ ] Ganti busana pada gambar AI Tari Sajojo (Papua) menjadi seperti contoh foto pengguna yang baru diunggah
-- [ ] Ganti kata sandi Nempo Team menjadi angka saja: 686434 (sama pola dengan proposal)
-- [ ] Tambahkan tombol unduh backup di Nempo Team yang mengambil seluruh data frontend dan backend
-- [ ] Verifikasi tampilan sampul di halaman `/program` dan `/program/tahun-baru-budaya-garut` lewat Playwright- [ ] Pasang foto sampul asli dari pengguna di proposal Tahun Baru Budaya Garut (menunggu file; unggahan belum terbaca)
-- [x] Busana Bali (Pendet)
-- [ ] Busana Jawa Barat (Jaipong)
-- [ ] Busana Sumatera Barat (Piring)
+## Proposal Tahun Baru Budaya Garut
+- [x] Busana Tari Gambyong (Jawa Tengah) diganti mengikuti foto contoh
+- [x] Busana Tari Sajojo (Papua) diganti mengikuti foto contoh
+- [x] Busana Tari Pendet (Bali) diganti mengikuti foto contoh
+- [x] Busana Tari Jaipong (Jawa Barat) diganti mengikuti foto contoh
+- [x] Busana Tari Piring (Sumatera Barat) diganti mengikuti foto contoh
+- [x] Latar slide diganti dari motif emas/batik menjadi hijau tirai
+- [x] Latar ornamen lama di slide Konsep Panggung & Dokumentasi dihapus
+- [x] Foto sampul asli dari pengguna terpasang
+- [ ] Ganti 5 foto busana dengan foto asli pengguna bila dikirim (saat ini hasil AI dengan baju mengikuti contoh)
 
-- [ ] Ganti latar slide proposal Tahun Baru dari motif batik menjadi hijau tirai (permintaan pengguna saat melihat halaman)
+## Nempo Team
+- [x] Kata sandi tim diganti
+- [x] Tombol unduh backup semua data frontend & backend
+- [ ] Pulihkan konten bawaan situs yang hilang setelah remix (Tour & Travel, daftar harga tim, arsip media)
 
-- [ ] Hapus sisa transisi yang masih memunculkan latar batik lama saat pindah slide
+## Lain-lain
+- [ ] Publikasikan aplikasi
