@@ -17,6 +17,12 @@ type JingleContextType = {
 const JingleContext = createContext<JingleContextType | null>(null);
 
 export function JingleProvider({ children }: { children: React.ReactNode }) {
+  const parent = useContext(JingleContext);
+  if (parent) return <>{children}</>;
+  return <JingleProviderInner>{children}</JingleProviderInner>;
+}
+
+function JingleProviderInner({ children }: { children: React.ReactNode }) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
   const [progress, setProgress] = useState(0);

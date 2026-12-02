@@ -14,6 +14,7 @@ import { PancoProvider } from "@/contexts/panco-context";
 import { CityFilterProvider } from "@/contexts/city-filter-context";
 import { ErrorBoundary } from "@/components/error-boundary";
 import { NetworkStatus } from "@/components/network-status";
+import { JingleProvider } from "@/contexts/jingle-context";
 import { JingleMiniPlayer } from "@/components/jingle-mini-player";
 import { ScrollDeer } from "@/components/scroll-deer";
 import { tampilkanRusa } from "@/lib/deer-visibility";
@@ -249,6 +250,7 @@ function App() {
 
   return (
     <ErrorBoundary>
+    <JingleProvider>
     <MatchProvider>
     <PancoProvider>
     <DarkModeProvider>
@@ -272,6 +274,7 @@ function App() {
     </DarkModeProvider>
     </PancoProvider>
     </MatchProvider>
+    </JingleProvider>
     </ErrorBoundary>
   );
 }
