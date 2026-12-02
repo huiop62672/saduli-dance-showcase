@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import latarMewah from "@/assets/tahun-baru-latar-mewah.webp.asset.json";
+import latarMewah from "@/assets/tahun-baru-latar-mewah.webp";
 import {
   KONTEN_SANGGAR_TAHUN_BARU,
   KOMPOSISI_PENARI_TAHUN_BARU,
@@ -16,7 +16,7 @@ import {
 function Frame({ children, foto, shade = "left" }: { children: ReactNode; foto?: string; shade?: "left" | "cover" | "content" }) {
   return (
     <div className={`tbb-slide ${foto ? "tbb-slide-photo" : "tbb-slide-editorial"}`}>
-      <img src={foto ?? latarMewah.url} alt="" className="tbb-photo" />
+      <img src={foto ?? latarMewah} alt="" className="tbb-photo" />
       <div className={foto ? `tbb-shade-${shade}` : "tbb-shade-editorial"} />
       <div className="tbb-body">{children}</div>
       <footer className="tbb-footer z-10">

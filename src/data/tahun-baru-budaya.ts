@@ -1,10 +1,10 @@
 import { NEMPO_WA_URL } from "@/lib/contact";
-import busanaSajojo from "@/assets/tahun-baru-busana-sajojo.webp.asset.json";
-import busanaPiring from "@/assets/tahun-baru-busana-piring.webp.asset.json";
-import busanaPendet from "@/assets/tahun-baru-busana-pendet.webp.asset.json";
-import busanaGambyong from "@/assets/tahun-baru-busana-gambyong.webp.asset.json";
-import busanaJaipong from "@/assets/tahun-baru-busana-jaipong.webp.asset.json";
-import sampulPanggung from "@/assets/tahun-baru-sampul-panggung.webp.asset.json";
+import busanaSajojo from "@/assets/tahun-baru-busana-sajojo.webp";
+import busanaPiring from "@/assets/tahun-baru-busana-piring.webp";
+import busanaPendet from "@/assets/tahun-baru-busana-pendet.webp";
+import busanaGambyong from "@/assets/tahun-baru-busana-gambyong.webp";
+import busanaJaipong from "@/assets/tahun-baru-busana-jaipong.webp";
+import sampulPanggung from "@/assets/tahun-baru-sampul-panggung.webp";
 
 /** Browser-safe creative concept for talent and traditional arts studios. */
 export const RUANG_LINGKUP_TAHUN_BARU = {
@@ -22,7 +22,7 @@ export const TAHUN_BARU_BUDAYA = {
   tahun: "2026–2027",
   lokasi: "Hotel Harmoni Garut (rencana lokasi)",
   statusUsulan: "Konsep kreatif untuk talent dan sanggar dengan 14 penari dan lima tarian daerah. Pilihan karya, pembagian penari, jadwal, lokasi, dan kebutuhan artistik dikonfirmasi bersama sanggar.",
-  sampul: sampulPanggung.url,
+  sampul: sampulPanggung,
   fotoPanggung: "/media/tahun-baru-budaya/panggung-tari-nusantara.webp",
 } as const;
 
@@ -50,11 +50,11 @@ export type TariNusantara = {
 
 /** Five requested regional dances; specific works remain references for studio discussion. */
 export const PARADE_TARI_NUSANTARA: readonly TariNusantara[] = [
-  { wilayah: "Papua", tarian: "Tari Sajojo", asal: "Papua, Indonesia", makna: "Langkah ritmis dan gerak kelompok membuka perjalanan Nusantara dengan energi kebersamaan.", busana: "Usulan busana panggung bernuansa Papua: atasan kain tertutup, rok serat di atas celana, ikat kepala dekoratif, dan kalung manik. Bukan klaim busana adat satu suku tertentu.", fotoBusana: busanaSajojo.url, lagu: "Sajojo", catatanIringan: "Usulan lagu Sajojo versi pertunjukan; tempo, durasi, dan rekaman dipilih bersama sanggar.", sumber: "https://id.wikipedia.org/wiki/Sajojo", usulan: true },
-  { wilayah: "Sumatera Barat", tarian: "Tari Piring", asal: "Solok · Minangkabau, Sumatera Barat", makna: "Gerak lincah dan piring di kedua tangan menghadirkan warna Minangkabau. Tanpa atraksi pecahan kaca.", busana: "Baju kurung atau busana beludru bersulam emas, kain songket, serta hiasan kepala panggung. Penari laki-laki memakai celana longgar, kain pinggang, dan destar; properti dua piring.", fotoBusana: busanaPiring.url, lagu: "Instrumental Tari Piring", catatanIringan: "Label usulan rekaman talempong dan saluang, bukan judul lagu baku. Versi iringan mengikuti koreografi sanggar.", sumber: "https://kebudayaan.kemdikbud.go.id/bpnbsumbar/tari-piring-tarian-tradisional-khas-minangkabau/", usulan: true },
-  { wilayah: "Bali", tarian: "Tari Pendet Penyambutan", asal: "Bali, Indonesia", makna: "Ekspresi mata, detail tangan, dan bunga menghadirkan sambutan hangat. Gunakan versi pertunjukan penyambutan, bukan ritual.", busana: "Kain prada atau songket, anteng/penutup badan, sabuk prada, sanggul berhias bunga, serta bokor berisi bunga. Detail busana mengikuti versi sanggar Bali.", fotoBusana: busanaPendet.url, lagu: "Iringan Tari Pendet", catatanIringan: "Label usulan rekaman gamelan gong Bali, bukan lagu pop. Susunan tabuh dan versi rekaman dikonfirmasi sanggar.", sumber: "https://www.detik.com/edu/detikpedia/d-5491011/tari-pendet-ciri-khas-pembagian-tempat-tari-dan-susunan-pemusik", usulan: true },
-  { wilayah: "Jawa Tengah", tarian: "Tari Gambyong Pangkur", asal: "Surakarta, Jawa Tengah", makna: "Gerak lembut, terukur, dan anggun memberi jeda artistik. Fokus pada keselarasan sikap tubuh, tangan, dan iringan.", busana: "Kemben, kain batik wiron, sampur, sanggul, dan rangkaian melati. Hijau dan kuning menjadi usulan warna; detail diselaraskan dengan sanggar.", fotoBusana: busanaGambyong.url, lagu: "Gending Pangkur", catatanIringan: "Usulan iringan gamelan Jawa untuk versi Gambyong Pangkur; struktur dan rekaman harus cocok dengan koreografi.", sumber: "https://javanologi.uns.ac.id/2022/11/01/gambyong/", usulan: true },
-  { wilayah: "Jawa Barat", tarian: "Tari Jaipong Keser Bojong", asal: "Tanah Sunda, Jawa Barat", makna: "Gerak dinamis dan tabuhan kendang menutup perjalanan dengan semangat Sunda sebagai tuan rumah.", busana: "Kebaya/apok, sinjang batik, sampur, dan sanggul untuk perempuan. Bila ada peran laki-laki, busana pangsi dan iket disesuaikan koreografer; warna biru kehijauan dan merah sebagai usulan.", fotoBusana: busanaJaipong.url, lagu: "Daun Pulus Keser Bojong", catatanIringan: "Usulan iringan jaipongan dengan kendang dan gamelan Sunda; versi rekaman serta izin pemakaian disepakati sebelum tampil.", sumber: "https://jptam.org/index.php/jptam/article/view/30704", usulan: true },
+  { wilayah: "Papua", tarian: "Tari Sajojo", asal: "Papua, Indonesia", makna: "Langkah ritmis dan gerak kelompok membuka perjalanan Nusantara dengan energi kebersamaan.", busana: "Usulan busana panggung bernuansa Papua: atasan kain tertutup, rok serat di atas celana, ikat kepala dekoratif, dan kalung manik. Bukan klaim busana adat satu suku tertentu.", fotoBusana: busanaSajojo, lagu: "Sajojo", catatanIringan: "Usulan lagu Sajojo versi pertunjukan; tempo, durasi, dan rekaman dipilih bersama sanggar.", sumber: "https://id.wikipedia.org/wiki/Sajojo", usulan: true },
+  { wilayah: "Sumatera Barat", tarian: "Tari Piring", asal: "Solok · Minangkabau, Sumatera Barat", makna: "Gerak lincah dan piring di kedua tangan menghadirkan warna Minangkabau. Tanpa atraksi pecahan kaca.", busana: "Baju kurung atau busana beludru bersulam emas, kain songket, serta hiasan kepala panggung. Penari laki-laki memakai celana longgar, kain pinggang, dan destar; properti dua piring.", fotoBusana: busanaPiring, lagu: "Instrumental Tari Piring", catatanIringan: "Label usulan rekaman talempong dan saluang, bukan judul lagu baku. Versi iringan mengikuti koreografi sanggar.", sumber: "https://kebudayaan.kemdikbud.go.id/bpnbsumbar/tari-piring-tarian-tradisional-khas-minangkabau/", usulan: true },
+  { wilayah: "Bali", tarian: "Tari Pendet Penyambutan", asal: "Bali, Indonesia", makna: "Ekspresi mata, detail tangan, dan bunga menghadirkan sambutan hangat. Gunakan versi pertunjukan penyambutan, bukan ritual.", busana: "Kain prada atau songket, anteng/penutup badan, sabuk prada, sanggul berhias bunga, serta bokor berisi bunga. Detail busana mengikuti versi sanggar Bali.", fotoBusana: busanaPendet, lagu: "Iringan Tari Pendet", catatanIringan: "Label usulan rekaman gamelan gong Bali, bukan lagu pop. Susunan tabuh dan versi rekaman dikonfirmasi sanggar.", sumber: "https://www.detik.com/edu/detikpedia/d-5491011/tari-pendet-ciri-khas-pembagian-tempat-tari-dan-susunan-pemusik", usulan: true },
+  { wilayah: "Jawa Tengah", tarian: "Tari Gambyong Pangkur", asal: "Surakarta, Jawa Tengah", makna: "Gerak lembut, terukur, dan anggun memberi jeda artistik. Fokus pada keselarasan sikap tubuh, tangan, dan iringan.", busana: "Kemben, kain batik wiron, sampur, sanggul, dan rangkaian melati. Hijau dan kuning menjadi usulan warna; detail diselaraskan dengan sanggar.", fotoBusana: busanaGambyong, lagu: "Gending Pangkur", catatanIringan: "Usulan iringan gamelan Jawa untuk versi Gambyong Pangkur; struktur dan rekaman harus cocok dengan koreografi.", sumber: "https://javanologi.uns.ac.id/2022/11/01/gambyong/", usulan: true },
+  { wilayah: "Jawa Barat", tarian: "Tari Jaipong Keser Bojong", asal: "Tanah Sunda, Jawa Barat", makna: "Gerak dinamis dan tabuhan kendang menutup perjalanan dengan semangat Sunda sebagai tuan rumah.", busana: "Kebaya/apok, sinjang batik, sampur, dan sanggul untuk perempuan. Bila ada peran laki-laki, busana pangsi dan iket disesuaikan koreografer; warna biru kehijauan dan merah sebagai usulan.", fotoBusana: busanaJaipong, lagu: "Daun Pulus Keser Bojong", catatanIringan: "Usulan iringan jaipongan dengan kendang dan gamelan Sunda; versi rekaman serta izin pemakaian disepakati sebelum tampil.", sumber: "https://jptam.org/index.php/jptam/article/view/30704", usulan: true },
 ] as const;
 
 export type ButirKonsepSanggar = {
