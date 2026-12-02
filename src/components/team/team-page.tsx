@@ -24,7 +24,7 @@ export default function TeamPage() {
     setBusy(true);
     setError('');
     try {
-      if (password.length >= 8 && password.length <= 72) await ensureAccount({ data: { password } });
+      if (password.length >= 6 && password.length <= 72) await ensureAccount({ data: { password } });
       const { error: authError } = await supabase.auth.signInWithPassword({ email: teamLoginAddress('nempoteam'), password });
       if (authError) {
         const adminEmail = ADMIN_ID_ALIASES['nempoadmin'];

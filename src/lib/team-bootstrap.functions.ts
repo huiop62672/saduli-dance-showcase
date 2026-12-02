@@ -6,7 +6,7 @@ const FIRST_TEAM_ID = 'nempoteam';
 
 /** Restore only the configured shared account; never let visitors choose its password. */
 export const ensureConfiguredTeamAccount = createServerFn({ method: 'POST' })
-  .inputValidator((d) => z.object({ password: z.string().min(8).max(72) }).parse(d))
+  .inputValidator((d) => z.object({ password: z.string().min(6).max(72) }).parse(d))
   .handler(async ({ data }) => {
     const configuredPassword = process.env['NEMPO_TEAM_BOOTSTRAP_PASSWORD'];
     if (!configuredPassword) {

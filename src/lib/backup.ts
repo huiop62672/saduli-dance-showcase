@@ -72,6 +72,9 @@ export type BackupTableResult = {
   error?: string;
 };
 
+/** One stored object inside a bucket: where it lives and how big it is. */
+export type BackupStoredFile = { bucket: string; path: string; size: number };
+
 export type BackupFile = {
   format: typeof BACKUP_FORMAT;
   version: number;
@@ -86,6 +89,8 @@ export type BackupFile = {
   data: Record<string, Record<string, unknown>[]>;
   /** Site design (colours, fonts, styles) as of this backup. */
   design?: { files: Record<string, string> };
+  /** Every object held in the site's storage buckets. */
+  files?: BackupStoredFile[];
 };
 
 /** Order column for stable pagination. */
