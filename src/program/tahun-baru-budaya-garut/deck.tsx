@@ -80,7 +80,7 @@ export default function TahunBaruBudayaDeck({ onKunci }: { onKunci: () => void }
       </div>
 
       {modePenuh && (
-          <Button variant="ghost" type="button" aria-label="Keluar layar penuh" title="Keluar layar penuh" style={{ position: "fixed", top: 16, right: 16 }} onClick={toggleLayarPenuh} className="fixed right-4 top-4 z-[200] grid h-11 w-11 place-items-center rounded-full border border-[var(--tbb-gold)] bg-[var(--tbb-bg-deep)] p-0 text-[var(--tbb-gold)]">
+          <Button variant="ghost" type="button" aria-label="Keluar layar penuh" title="Keluar layar penuh" style={{ position: "fixed", top: 16, right: 16, zIndex: 2147483600 }} onClick={toggleLayarPenuh} className="fixed right-4 top-4 z-[200] grid h-11 w-11 place-items-center rounded-full border border-[var(--tbb-gold)] bg-[var(--tbb-bg-deep)] p-0 text-[var(--tbb-gold)]">
               <Minimize2 className="h-4 w-4" />
             </Button>
       )}
