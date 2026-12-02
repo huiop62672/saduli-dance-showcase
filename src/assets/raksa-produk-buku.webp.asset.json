@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "aefbb065-5df3-4eef-812c-0ce68da210fe",
-  "project_id": "e04a26d4-82c1-4ad0-85ec-81ab20450d7b",
-  "url": "/__l5e/assets-v1/aefbb065-5df3-4eef-812c-0ce68da210fe/raksa-produk-buku.webp",
-  "r2_key": "a/v1/e04a26d4-82c1-4ad0-85ec-81ab20450d7b/aefbb065-5df3-4eef-812c-0ce68da210fe/raksa-produk-buku.webp",
-  "original_filename": "raksa-produk-buku.webp",
-  "size": 59558,
   "content_type": "image/webp",
-  "created_at": "2026-12-02T17:33:49Z"
+  "created_at": "2026-12-02T17:33:49Z",
+  "original_filename": "raksa-produk-buku.webp",
+  "project_id": "75c9ee30-ae21-40fb-994b-b2994adb2461",
+  "r2_key": "a/v1/75c9ee30-ae21-40fb-994b-b2994adb2461/aefbb065-5df3-4eef-812c-0ce68da210fe/raksa-produk-buku.webp",
+  "size": 59558,
+  "url": "/__l5e/assets-v1/aefbb065-5df3-4eef-812c-0ce68da210fe/raksa-produk-buku.webp",
+  "version": 1
 }

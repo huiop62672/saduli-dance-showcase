@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "587cceca-ecf6-4ab3-861d-33c544ea4ddf",
-  "project_id": "e04a26d4-82c1-4ad0-85ec-81ab20450d7b",
-  "url": "/__l5e/assets-v1/587cceca-ecf6-4ab3-861d-33c544ea4ddf/raksa-produk-kursi.webp",
-  "r2_key": "a/v1/e04a26d4-82c1-4ad0-85ec-81ab20450d7b/587cceca-ecf6-4ab3-861d-33c544ea4ddf/raksa-produk-kursi.webp",
-  "original_filename": "raksa-produk-kursi.webp",
-  "size": 68896,
   "content_type": "image/webp",
-  "created_at": "2026-12-02T17:33:48Z"
+  "created_at": "2026-12-02T17:33:48Z",
+  "original_filename": "raksa-produk-kursi.webp",
+  "project_id": "75c9ee30-ae21-40fb-994b-b2994adb2461",
+  "r2_key": "a/v1/75c9ee30-ae21-40fb-994b-b2994adb2461/587cceca-ecf6-4ab3-861d-33c544ea4ddf/raksa-produk-kursi.webp",
+  "size": 68896,
+  "url": "/__l5e/assets-v1/587cceca-ecf6-4ab3-861d-33c544ea4ddf/raksa-produk-kursi.webp",
+  "version": 1
 }

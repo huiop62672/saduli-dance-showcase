@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "37a86e70-4205-47f0-bc99-fda04d320cbd",
-  "project_id": "e04a26d4-82c1-4ad0-85ec-81ab20450d7b",
-  "url": "/__l5e/assets-v1/37a86e70-4205-47f0-bc99-fda04d320cbd/tahun-baru-sampul-penari.webp",
-  "r2_key": "a/v1/e04a26d4-82c1-4ad0-85ec-81ab20450d7b/37a86e70-4205-47f0-bc99-fda04d320cbd/tahun-baru-sampul-penari.webp",
-  "original_filename": "tahun-baru-sampul-penari.webp",
-  "size": 158668,
   "content_type": "image/webp",
-  "created_at": "2026-12-02T17:38:53Z"
+  "created_at": "2026-12-02T17:38:53Z",
+  "original_filename": "tahun-baru-sampul-penari.webp",
+  "project_id": "75c9ee30-ae21-40fb-994b-b2994adb2461",
+  "r2_key": "a/v1/75c9ee30-ae21-40fb-994b-b2994adb2461/37a86e70-4205-47f0-bc99-fda04d320cbd/tahun-baru-sampul-penari.webp",
+  "size": 158668,
+  "url": "/__l5e/assets-v1/37a86e70-4205-47f0-bc99-fda04d320cbd/tahun-baru-sampul-penari.webp",
+  "version": 1
 }

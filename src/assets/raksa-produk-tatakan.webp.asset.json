@@ -1,11 +1,11 @@
 {
-  "version": 1,
   "asset_id": "336028f1-e39e-428e-b02c-71d3930254ee",
-  "project_id": "e04a26d4-82c1-4ad0-85ec-81ab20450d7b",
-  "url": "/__l5e/assets-v1/336028f1-e39e-428e-b02c-71d3930254ee/raksa-produk-tatakan.webp",
-  "r2_key": "a/v1/e04a26d4-82c1-4ad0-85ec-81ab20450d7b/336028f1-e39e-428e-b02c-71d3930254ee/raksa-produk-tatakan.webp",
-  "original_filename": "raksa-produk-tatakan.webp",
-  "size": 36828,
   "content_type": "image/webp",
-  "created_at": "2026-12-02T17:33:49Z"
+  "created_at": "2026-12-02T17:33:49Z",
+  "original_filename": "raksa-produk-tatakan.webp",
+  "project_id": "75c9ee30-ae21-40fb-994b-b2994adb2461",
+  "r2_key": "a/v1/75c9ee30-ae21-40fb-994b-b2994adb2461/336028f1-e39e-428e-b02c-71d3930254ee/raksa-produk-tatakan.webp",
+  "size": 36828,
+  "url": "/__l5e/assets-v1/336028f1-e39e-428e-b02c-71d3930254ee/raksa-produk-tatakan.webp",
+  "version": 1
 }
