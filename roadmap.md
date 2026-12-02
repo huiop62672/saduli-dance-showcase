@@ -1,6 +1,7 @@
 # Roadmap
 
 ## Proposal Tahun Baru Budaya Garut
+- [x] Ganti hanya foto latar slide terakhir dengan foto penari yang dikirim
 - [x] Sederhanakan kontak penutup agar tidak berulang
 - [x] Rapikan bentuk tombol Hubungi Kami agar profesional
 - [x] Ganti tulisan Proposal menjadi Konsep pada halaman Tahun Baru
