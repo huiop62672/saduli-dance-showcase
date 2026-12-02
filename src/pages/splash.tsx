@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import nempoLogoWhite from "@/assets/nempo-bumper-logo-white.png";
 import { TandukBersinar } from "@/components/tanduk-bersinar";
 
 interface Props { onDone: () => void; }
@@ -194,27 +193,6 @@ export default function SplashScreen({ onDone }: Props) {
         animation: "splSlideIn 0.85s cubic-bezier(0.34,1.2,0.64,1) 0.25s both",
         willChange: "transform, opacity",
       }}>
-        <div style={{ position: "relative", width: "100%", display: "flex", justifyContent: "center" }}>
-          <div style={{
-            position: "absolute", bottom: "6%", left: "50%",
-            transform: "translateX(-50%)",
-            width: 260, height: 40, borderRadius: "50%",
-            background: "rgba(255,195,0,0.18)",
-            filter: "blur(18px)",
-            animation: "splFloat 3s ease-in-out infinite 1s",
-          }} />
-          <div style={{
-            width: "100%", maxWidth: 380, paddingInline: 8,
-            animation: "splFloat 4s ease-in-out infinite 1.2s",
-          }}>
-            <img
-              src={nempoLogoWhite}
-              alt="Logo Nempo"
-              style={{ width: "100%", height: "var(--spl-lottie)", objectFit: "contain" }}
-            />
-          </div>
-        </div>
-
         {/* Progress bar */}
         <div style={{
           width: "100%", paddingInline: 44, paddingTop: 10,
