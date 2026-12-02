@@ -116,7 +116,7 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
       );
     case "konsep":
       return (
-        <Frame foto={TAHUN_BARU_BUDAYA.fotoPanggung} shade="left">
+        <Frame>
           <div className="my-auto max-w-[54%]">
             <p className="tbb-eyebrow">Konsep Panggung</p>
             <h2 className="tbb-title">Lima Tarian, Satu Perjalanan Nusantara</h2>
@@ -191,7 +191,7 @@ export function SlideTahunBaru({ id }: { id: JenisSlideTahunBaru }) {
       );
     case "dokumentasi":
       return (
-        <Frame foto={TAHUN_BARU_BUDAYA.fotoPanggung} shade="left">
+        <Frame>
           <div className="my-auto max-w-[54%]">
             <p className="tbb-eyebrow">Dokumentasi & Atribusi</p>
             <h2 className="tbb-title">Karya Sanggar Tetap Terlihat</h2>
