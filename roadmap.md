@@ -1,6 +1,8 @@
 # Roadmap
 
 ## Proposal Tahun Baru Budaya Garut
+- [x] Ganti nama tarian Jawa Barat menjadi Tari Jaipong Kreasi dan verifikasi proposal
+- [x] Ganti nama tarian Jawa Tengah menjadi Tari Rama Sinta, lagu tetap Lestari
 - [x] Ganti lagu Jawa Barat menjadi Manuk Dadali dan cek langsung di proposal
 - [x] Busana Tari Gambyong (Jawa Tengah) diganti mengikuti foto contoh
 - [x] Busana Tari Sajojo (Papua) diganti mengikuti foto contoh

@@ -60,9 +60,19 @@ describe("Konsep kolaborasi Gema Budaya Nusantara untuk talent dan sanggar", () 
     expect(jawaTengah?.lagu).toBe("Lestari");
   });
 
+  it("nama tarian Jawa Tengah adalah Tari Rama Sinta", () => {
+    const jawaTengah = PARADE_TARI_NUSANTARA.find((t) => t.wilayah === "Jawa Tengah");
+    expect(jawaTengah?.tarian).toBe("Tari Rama Sinta");
+  });
+
   it("judul lagu Jawa Barat adalah Manuk Dadali", () => {
     const jawaBarat = PARADE_TARI_NUSANTARA.find((t) => t.wilayah === "Jawa Barat");
     expect(jawaBarat?.lagu).toBe("Manuk Dadali");
+  });
+
+  it("nama tarian Jawa Barat adalah Tari Jaipong Kreasi", () => {
+    const jawaBarat = PARADE_TARI_NUSANTARA.find((t) => t.wilayah === "Jawa Barat");
+    expect(jawaBarat?.tarian).toBe("Tari Jaipong Kreasi");
   });
 
   it("setiap bagian kolaborasi memiliki bahan diskusi yang lengkap", () => {
