@@ -4,10 +4,10 @@ import { NempoShell } from "@/components/nempo-shell";
 export const Route = createFileRoute("/program/tahun-baru-budaya-garut")({
   head: () => ({
     meta: [
-      { title: "Gema Budaya Nusantara — Konsep Talent & Sanggar | Saduli Ragap Present" },
-      { name: "description", content: "Konsep Saduli Ragap Present di Hotel Harmoni Garut: 5 penari laki-laki, 7 perempuan, dan lima tarian Papua, Sumatera Barat, Bali, Jawa Tengah, Jawa Barat." },
-      { property: "og:title", content: "Gema Budaya Nusantara — Konsep Kolaborasi Talent & Sanggar" },
-      { property: "og:description", content: "Konsep kolaborasi talent dan sanggar oleh Saduli Ragap Present: 12 penari dan lima tarian daerah Nusantara di Hotel Harmoni Garut." },
+      { title: "Gema Budaya Nusantara — Proposal Pertunjukan | Saduli Ragap Present" },
+      { name: "description", content: "Proposal pertunjukan Saduli Ragap Present di Hotel Harmoni Garut: 5 penari laki-laki, 7 perempuan, dan lima tarian Papua, Sumatera Barat, Bali, Jawa Tengah, Jawa Barat." },
+      { property: "og:title", content: "Gema Budaya Nusantara — Proposal Pertunjukan" },
+      { property: "og:description", content: "Proposal pertunjukan budaya oleh Saduli Ragap Present: 12 penari dan lima tarian daerah Nusantara di Hotel Harmoni Garut." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },

@@ -1,4 +1,3 @@
-import { NEMPO_WA_URL } from "@/lib/contact";
 import busanaSajojo from "@/assets/tahun-baru-busana-sajojo.webp";
 import busanaPiring from "@/assets/tahun-baru-busana-piring.webp";
 import busanaPendet from "@/assets/tahun-baru-busana-pendet.webp";
@@ -6,22 +5,25 @@ import busanaGambyong from "@/assets/tahun-baru-busana-gambyong.webp";
 import busanaJaipong from "@/assets/tahun-baru-busana-jaipong.webp";
 import sampulPanggung from "@/assets/tahun-baru-sampul-penari.webp";
 
-/** Browser-safe creative concept for talent and traditional arts studios. */
+export const WHATSAPP_SADULI_TAHUN_BARU = { nomor: "082128028676", url: "https://wa.me/6282128028676" } as const;
+
+
+/** Browser-safe performance offer for clients. */
 export const RUANG_LINGKUP_TAHUN_BARU = {
-  jenis: "konsep-kolaborasi",
-  audiens: ["talent", "sanggar"],
+  jenis: "penawaran-pertunjukan",
+  audiens: ["klien"],
   bukanProposalEO: true,
 } as const;
 
 export const TAHUN_BARU_BUDAYA = {
   slug: "tahun-baru-budaya-garut",
   judul: "Gema Budaya Nusantara — Tahun Baru 2027",
-  tagline: "Dari Garut untuk Nusantara — Konsep Kolaborasi Talent & Sanggar",
+  tagline: "Dari Garut untuk Nusantara — Pertunjukan Budaya untuk Acara Anda",
   penyelenggara: "Saduli Ragap Present",
-  mitra: "Saduli Ragap Present · Konsep untuk Talent & Sanggar",
+  mitra: "Saduli Ragap Present · Proposal Pertunjukan",
   tahun: "2026–2027",
   lokasi: "Hotel Harmoni Garut (rencana lokasi)",
-  statusUsulan: "Konsep kreatif untuk talent dan sanggar dengan 12 penari dan lima tarian daerah. Pilihan karya, pembagian penari, jadwal, lokasi, dan kebutuhan artistik dikonfirmasi bersama sanggar.",
+  statusUsulan: "Penawaran pertunjukan budaya dengan 12 penari dan lima tarian daerah. Jadwal, lokasi, durasi, serta kebutuhan acara disepakati bersama klien.",
   sampul: sampulPanggung,
   fotoPanggung: "/media/tahun-baru-budaya/panggung-tari-nusantara.webp",
 } as const;
@@ -50,11 +52,11 @@ export type TariNusantara = {
 
 /** Five requested regional dances; specific works remain references for studio discussion. */
 export const PARADE_TARI_NUSANTARA: readonly TariNusantara[] = [
-  { wilayah: "Papua", tarian: "Tari Sajojo", asal: "Papua, Indonesia", makna: "Langkah ritmis dan gerak kelompok membuka perjalanan Nusantara dengan energi kebersamaan.", busana: "Usulan busana panggung bernuansa Papua: atasan kain tertutup, rok serat di atas celana, ikat kepala dekoratif, dan kalung manik. Bukan klaim busana adat satu suku tertentu.", fotoBusana: busanaSajojo, lagu: "Sajojo", catatanIringan: "Usulan lagu Sajojo versi pertunjukan; tempo, durasi, dan rekaman dipilih bersama sanggar.", sumber: "https://id.wikipedia.org/wiki/Sajojo", usulan: true },
-  { wilayah: "Sumatera Barat", tarian: "Tari Piring", asal: "Solok · Minangkabau, Sumatera Barat", makna: "Gerak lincah dan piring di kedua tangan menghadirkan warna Minangkabau. Tanpa atraksi pecahan kaca.", busana: "Baju kurung atau busana beludru bersulam emas, kain songket, serta hiasan kepala panggung. Penari laki-laki memakai celana longgar, kain pinggang, dan destar; properti dua piring.", fotoBusana: busanaPiring, lagu: "Instrumental Tari Piring", catatanIringan: "Label usulan rekaman talempong dan saluang, bukan judul lagu baku. Versi iringan mengikuti koreografi sanggar.", sumber: "https://kebudayaan.kemdikbud.go.id/bpnbsumbar/tari-piring-tarian-tradisional-khas-minangkabau/", usulan: true },
-  { wilayah: "Bali", tarian: "Tari Pendet Penyambutan", asal: "Bali, Indonesia", makna: "Ekspresi mata, detail tangan, dan bunga menghadirkan sambutan hangat. Gunakan versi pertunjukan penyambutan, bukan ritual.", busana: "Kain prada atau songket, anteng/penutup badan, sabuk prada, sanggul berhias bunga, serta bokor berisi bunga. Detail busana mengikuti versi sanggar Bali.", fotoBusana: busanaPendet, lagu: "Iringan Tari Pendet", catatanIringan: "Label usulan rekaman gamelan gong Bali, bukan lagu pop. Susunan tabuh dan versi rekaman dikonfirmasi sanggar.", sumber: "https://www.detik.com/edu/detikpedia/d-5491011/tari-pendet-ciri-khas-pembagian-tempat-tari-dan-susunan-pemusik", usulan: true },
-  { wilayah: "Jawa Tengah", tarian: "Tari Rama Sinta", asal: "Surakarta, Jawa Tengah", makna: "Gerak lembut, terukur, dan anggun memberi jeda artistik. Fokus pada keselarasan sikap tubuh, tangan, dan iringan.", busana: "Kemben, kain batik wiron, sampur, sanggul, dan rangkaian melati. Hijau dan kuning menjadi usulan warna; detail diselaraskan dengan sanggar.", fotoBusana: busanaGambyong, lagu: "Lestari", catatanIringan: "Lagu Lestari sebagai iringan Tari Rama Sinta; struktur dan rekaman diselaraskan dengan koreografi bersama sanggar.", sumber: "https://javanologi.uns.ac.id/2022/11/01/gambyong/", usulan: true },
-  { wilayah: "Jawa Barat", tarian: "Tari Jaipong Kreasi", asal: "Tanah Sunda, Jawa Barat", makna: "Gerak dinamis dan tabuhan kendang menutup perjalanan dengan semangat Sunda sebagai tuan rumah.", busana: "Kebaya/apok, sinjang batik, sampur, dan sanggul untuk perempuan. Bila ada peran laki-laki, busana pangsi dan iket disesuaikan koreografer; warna biru kehijauan dan merah sebagai usulan.", fotoBusana: busanaJaipong, lagu: "Manuk Dadali", catatanIringan: "Lagu Manuk Dadali sebagai iringan penampilan Jawa Barat; aransemen, tempo, dan versi rekaman diselaraskan dengan koreografi bersama sanggar.", sumber: "https://jptam.org/index.php/jptam/article/view/30704", usulan: true },
+  { wilayah: "Papua", tarian: "Tari Sajojo", asal: "Papua, Indonesia", makna: "Langkah ritmis dan gerak kelompok membuka perjalanan Nusantara dengan energi kebersamaan.", busana: "Usulan busana panggung bernuansa Papua: atasan kain tertutup, rok serat di atas celana, ikat kepala dekoratif, dan kalung manik. Bukan klaim busana adat satu suku tertentu.", fotoBusana: busanaSajojo, lagu: "Sajojo", catatanIringan: "Usulan lagu Sajojo versi pertunjukan; tempo, durasi, dan rekaman dipilih bersama tim artistik.", sumber: "https://id.wikipedia.org/wiki/Sajojo", usulan: true },
+  { wilayah: "Sumatera Barat", tarian: "Tari Piring", asal: "Solok · Minangkabau, Sumatera Barat", makna: "Gerak lincah dan piring di kedua tangan menghadirkan warna Minangkabau. Tanpa atraksi pecahan kaca.", busana: "Baju kurung atau busana beludru bersulam emas, kain songket, serta hiasan kepala panggung. Penari laki-laki memakai celana longgar, kain pinggang, dan destar; properti dua piring.", fotoBusana: busanaPiring, lagu: "Instrumental Tari Piring", catatanIringan: "Label usulan rekaman talempong dan saluang, bukan judul lagu baku. Versi iringan mengikuti koreografi tim artistik.", sumber: "https://kebudayaan.kemdikbud.go.id/bpnbsumbar/tari-piring-tarian-tradisional-khas-minangkabau/", usulan: true },
+  { wilayah: "Bali", tarian: "Tari Kecak", asal: "Bali, Indonesia", makna: "Seruan ritmis ‘cak’, gerak serempak, dan kisah Ramayana menghadirkan kekuatan kebersamaan. Diusulkan sebagai adaptasi panggung ringkas, bukan pementasan kolosal penuh.", busana: "Kain poleng untuk kelompok vokal; busana tokoh Ramayana mengikuti peran. Foto merupakan referensi awal busana Bali; kostum akhir dan formasi disepakati bersama tim artistik.", fotoBusana: busanaPendet, lagu: "Vokal Kecak (Cak)", catatanIringan: "Pola vokal ‘cak’ menjadi iringan utama. Vokal langsung atau rekaman, durasi, dan pembagian peran disesuaikan dengan tim yang tersedia.", sumber: "https://www.detik.com/bali/budaya/d-7325711/mengenal-tari-kecak-dari-bali-sejarah-makna-dan-keunikannya", usulan: true },
+  { wilayah: "Jawa Tengah", tarian: "Tari Rama Sinta", asal: "Tradisi tari Jawa · Jawa Tengah", makna: "Terinspirasi kisah Rama dan Sinta dalam Ramayana: cinta, kesetiaan, dan perjuangan disampaikan melalui gerak ekspresif serta interaksi antartokoh.", busana: "Busana panggung Jawa disesuaikan dengan karakter Rama dan Sinta, termasuk kain, hiasan kepala, dan aksesori. Foto menjadi referensi awal; detail tiap peran ditentukan bersama tim artistik.", fotoBusana: busanaGambyong, lagu: "Lestari", catatanIringan: "Lagu Lestari digunakan untuk versi kreasi proposal ini, bukan iringan baku Ramayana. Aransemen dan durasi mengikuti adegan serta koreografi tim artistik.", sumber: "https://jurnal.isi-ska.ac.id/index.php/greget/article/view/1661", usulan: true },
+  { wilayah: "Jawa Barat", tarian: "Tari Jaipong Kreasi", asal: "Tanah Sunda, Jawa Barat", makna: "Gerak lincah, ekspresif, dan aksen kendang khas Jaipong dipadukan dalam koreografi kreasi. Penutup penuh energi yang membawa semangat Sunda sebagai tuan rumah.", busana: "Kebaya atau apok, sinjang, sampur, dan hiasan kepala untuk perempuan; busana laki-laki mengikuti peran. Warna dan properti diselaraskan dengan koreografi kreasi tim artistik.", fotoBusana: busanaJaipong, lagu: "Manuk Dadali", catatanIringan: "Manuk Dadali diaransemen untuk Jaipong Kreasi dengan aksen kendang Sunda. Tempo, durasi, dan versi rekaman disepakati bersama tim artistik.", sumber: "https://jptam.org/index.php/jptam/article/view/30704", usulan: true },
 ] as const;
 
 export type ButirKonsepSanggar = {
@@ -71,53 +73,25 @@ export const KONTEN_SANGGAR_TAHUN_BARU = {
     { label: "Tujuan", judul: "Satu Perjalanan Nusantara", isi: "Merayakan keberagaman dan kebersamaan menjelang tahun baru, tanpa menghilangkan ciri khas setiap daerah." },
   ],
   nilai: [
-    { label: "Panggung Karya", judul: "Ruang untuk Karya Sanggar", isi: "Setiap penampilan dirancang agar karakter, kemampuan, dan identitas seni sanggar tetap terlihat." },
-    { label: "Lintas Budaya", judul: "Bertemu Talent Daerah Lain", isi: "Sanggar dapat berdiskusi dan membangun karya bersama penari, musisi, serta koreografer lintas tradisi." },
-    { label: "Apresiasi", judul: "Identitas Tetap Dibawa", isi: "Nama sanggar, koreografer, dan talent dibicarakan sejak awal agar atribusi karya disepakati bersama." },
+    { label: "Pengalaman", judul: "Lima Warna Nusantara", isi: "Rangkaian tarian daerah menghadirkan pengalaman budaya yang beragam bagi tamu acara Anda." },
+    { label: "Penampilan", judul: "Visual yang Berkesan", isi: "Kostum dan karakter gerak setiap daerah memberi warna pada panggung tahun baru." },
+    { label: "Kebersamaan", judul: "Satu Tim, Satu Pertunjukan", isi: "Dua belas penari membawakan lima bagian tari dengan pergantian penampilan yang terkoordinasi." },
   ],
   peran: [
-    { label: "Sanggar Tari", judul: "Penari & Koreografi", isi: "Menyiapkan tim 5 laki-laki dan 7 perempuan. Formasi tiap tarian mengikuti kebutuhan karya; tidak semua penari wajib tampil pada setiap bagian." },
-    { label: "Talent Musik", judul: "Musik & Iringan", isi: "Mengembangkan iringan tradisional atau kolaborasi musik sesuai kebutuhan koreografi." },
-    { label: "Koreografer", judul: "Penyatuan Gerak", isi: "Membantu transisi dan adegan kolaborasi tanpa mengubah pakem yang dijaga masing-masing sanggar." },
-    { label: "Kreator Pendukung", judul: "Kostum, Rias & Properti", isi: "Menyiapkan detail visual yang mendukung penampilan dan tetap menghormati konteks budayanya." },
-  ],
-  persiapan: [
-    { label: "Profil", judul: "Ceritakan Sanggar Anda", isi: "Nama sanggar, bidang seni, pengalaman, kontak penanggung jawab, dan gambaran talent yang terlibat." },
-    { label: "Penampilan", judul: "Siapkan Lima Bagian Tari", isi: "Ajukan karya untuk lima daerah yang dipilih, durasi tiap bagian, dan pembagian peran dari tim 12 penari yang sama." },
-    { label: "Referensi", judul: "Tunjukkan Karakter Karya", isi: "Foto atau video penampilan dapat membantu diskusi gerak, komposisi, dan kebutuhan panggung." },
-    { label: "Artistik", judul: "Sampaikan Kebutuhan", isi: "Iringan, kostum, properti, pola lantai, serta hal teknis yang penting bagi keselamatan penari." },
-  ],
-  alur: [
-    { label: "Perkenalan", judul: "Diskusi Awal", isi: "Saduli Ragap dan sanggar saling mengenal karya, pengalaman, serta harapan dari kolaborasi." },
-    { label: "Kurasi Bersama", judul: "Pilih Bentuk Penampilan", isi: "Tarian, musik, durasi, dan bagian kolaborasi ditentukan melalui diskusi, bukan penugasan sepihak." },
-    { label: "Proses Kreatif", judul: "Latihan & Penyatuan", isi: "Latih lima tarian, lalu satukan jalur masuk-keluar penari, pergantian kostum, dan perpindahan musik agar penampilan mengalir." },
-    { label: "Penampilan", judul: "Tampil & Dokumentasi", isi: "Pelaksanaan, kredit, serta penggunaan dokumentasi mengikuti kesepakatan yang telah dibicarakan." },
+    { label: "Penari", judul: "12 Penari Profesional", isi: "Tim terdiri dari 7 penari perempuan dan 5 penari laki-laki, dengan formasi sesuai kebutuhan setiap tarian." },
+    { label: "Pertunjukan", judul: "Konsep & Koreografi", isi: "Lima tarian daerah dirangkai menjadi perjalanan budaya untuk acara Anda." },
+    { label: "Busana", judul: "Kostum Pertunjukan", isi: "Busana panggung disiapkan untuk mendukung karakter tiap penampilan." },
+    { label: "Pendukung", judul: "Crew & Penari Bendera", isi: "Crew mendampingi tim dan penari bendera melengkapi bagian pertunjukan." },
   ],
   artistik: [
-    { label: "Musik", judul: "Iringan yang Menghidupkan Gerak", isi: "Rekaman atau musisi langsung dipilih berdasarkan kebutuhan karya dan hasil diskusi dengan talent musik." },
-    { label: "Visual", judul: "Kostum, Rias & Warna", isi: "Identitas visual setiap daerah dijaga, sementara benang merah panggung dapat hadir melalui detail kecil." },
-    { label: "Properti", judul: "Fungsi Sebelum Dekorasi", isi: "Properti harus mendukung gerak dan aman digunakan; bentuk serta penggunaannya dikonfirmasi sanggar." },
-  ],
-  latihan: [
-    { label: "Di Sanggar", judul: "Pendalaman Karya", isi: "Masing-masing sanggar memimpin latihan inti sesuai metode, pakem, dan kebutuhan para talentnya." },
-    { label: "Bersama", judul: "Penyatuan Kolaborasi", isi: "Pertemuan difokuskan pada transisi, komposisi bersama, dan bagian yang memang melibatkan lintas sanggar." },
-    { label: "Di Area Tampil", judul: "Gladi & Penyesuaian", isi: "Penyesuaian akhir dilakukan setelah talent mencoba pola lantai, musik, serta kondisi area penampilan." },
-  ],
-  kesepakatan: [
-    { label: "Atribusi", judul: "Nama & Kredit", isi: "Penulisan nama sanggar, koreografer, pemusik, dan talent disepakati sebelum materi publikasi dibuat." },
-    { label: "Rekaman", judul: "Persetujuan Dokumentasi", isi: "Pengambilan serta penggunaan foto dan video dibicarakan terbuka, terutama bila melibatkan talent anak." },
-    { label: "Karya", judul: "Penghormatan pada Tradisi", isi: "Perubahan gerak, musik, kostum, atau properti tidak dilakukan tanpa persetujuan pemilik karya." },
-    { label: "Komitmen", judul: "Jadwal yang Realistis", isi: "Jadwal diskusi dan latihan disusun dengan mempertimbangkan kesiapan talent serta kegiatan sanggar." },
-  ],
-  dokumentasi: [
-    { label: "Kredit", judul: "Sanggar Tidak Hilang di Balik Panggung", isi: "Identitas dan peran kreator disiapkan sebagai bagian dari kebutuhan dokumentasi, sesuai kesepakatan." },
-    { label: "Arsip", judul: "Catatan Proses Kreatif", isi: "Latihan dan penampilan dapat menjadi arsip bersama bila seluruh pihak menyetujui perekaman." },
-    { label: "Karya Bersama", judul: "Bahan Evaluasi", isi: "Dokumentasi membantu sanggar menilai penampilan dan merumuskan kolaborasi berikutnya." },
+    { label: "Musik", judul: "Iringan Berkarakter", isi: "Sajojo, iringan Tari Piring, vokal Kecak, Lestari, dan Manuk Dadali mengiringi perjalanan budaya." },
+    { label: "Visual", judul: "Kostum Lima Daerah", isi: "Busana dan warna panggung mendukung karakter Papua, Sumatera Barat, Bali, Jawa Tengah, dan Jawa Barat." },
+    { label: "Properti", judul: "Detail yang Mendukung", isi: "Piring, sampur, serta properti sesuai tarian memperkuat penampilan dan tetap memperhatikan keselamatan." },
   ],
   peserta: [
-    { label: "Sanggar Seni", judul: "Tari, Musik & Tradisi", isi: "Sanggar dengan karya yang telah ada maupun gagasan baru dapat mengajukan bentuk kolaborasi." },
-    { label: "Talent Individu", judul: "Penari, Pemusik & Koreografer", isi: "Talent dapat membuka diskusi mengenai kemampuan, referensi karya, dan peran yang ingin diambil." },
-    { label: "Komunitas Kreatif", judul: "Kostum, Rias & Dokumentasi", isi: "Kreator pendukung dapat menawarkan gagasan visual atau dokumentasi yang relevan dengan konsep." },
+    { label: "Acara", judul: "Tanggal & Lokasi", isi: "Sampaikan tanggal dan lokasi acara agar kami dapat memeriksa ketersediaan tim." },
+    { label: "Penampilan", judul: "Durasi & Kebutuhan", isi: "Sesuaikan durasi pertunjukan dengan agenda dan kebutuhan acara Anda." },
+    { label: "Kontak", judul: "Saduli Ragap Present", isi: "Hubungi Saduli melalui WhatsApp 082128028676 untuk pemesanan paket pertunjukan." },
   ],
 } as const satisfies Record<string, readonly ButirKonsepSanggar[]>;
 
@@ -132,12 +106,7 @@ export type JenisSlideTahunBaru =
   | "tari-jawa-tengah"
   | "tari-jawa-barat"
   | "peran"
-  | "persiapan"
-  | "alur"
   | "artistik"
-  | "latihan"
-  | "kesepakatan"
-  | "dokumentasi"
   | "paket"
   | "gabung"
   | "penutup";
@@ -150,32 +119,27 @@ export type MetaSlideTahunBaru = {
 /** Authoritative slide manifest: the program card count derives from this array. */
 export const SLIDE_TAHUN_BARU: readonly MetaSlideTahunBaru[] = [
   { id: "sampul", judul: "Sampul — Gema Budaya Nusantara 2027" },
-  { id: "tentang", judul: "Tentang Konsep untuk Talent & Sanggar" },
-  { id: "nilai", judul: "Nilai Kolaborasi untuk Sanggar" },
-  { id: "konsep", judul: "Konsep Panggung: Peuting Budaya Nusantara" },
+  { id: "tentang", judul: "Tentang Pertunjukan" },
+  { id: "nilai", judul: "Keunggulan Pertunjukan" },
+  { id: "konsep", judul: "Konsep Panggung: Gema Budaya Nusantara" },
   { id: "tari-papua", judul: "Tari Sajojo · Papua" },
   { id: "tari-sumatera-barat", judul: "Tari Piring · Sumatera Barat" },
-  { id: "tari-bali", judul: "Tari Pendet · Bali" },
+  { id: "tari-bali", judul: "Tari Kecak · Bali" },
   { id: "tari-jawa-tengah", judul: "Tari Rama Sinta · Jawa Tengah" },
   { id: "tari-jawa-barat", judul: "Tari Jaipong Kreasi · Jawa Barat" },
-  { id: "peran", judul: "Peran Talent, Sanggar & Kreator" },
-  { id: "persiapan", judul: "Yang Perlu Disiapkan Sanggar" },
-  { id: "alur", judul: "Alur Diskusi & Kolaborasi" },
+  { id: "peran", judul: "Tim Pertunjukan" },
   { id: "artistik", judul: "Arah Musik, Kostum & Properti" },
-  { id: "latihan", judul: "Latihan & Penyatuan Penampilan" },
-  { id: "kesepakatan", judul: "Kesepakatan Kreatif Bersama" },
-  { id: "dokumentasi", judul: "Dokumentasi & Kredit Sanggar" },
   { id: "paket", judul: "Paket Pertunjukan Rp7.500.000" },
-  { id: "gabung", judul: "Siapa yang Bisa Berkolaborasi" },
-  { id: "penutup", judul: "Ajakan Diskusi Kolaborasi Sanggar" },
+  { id: "gabung", judul: "Pemesanan Pertunjukan" },
+  { id: "penutup", judul: "Hubungi Saduli" },
 ] as const;
 
 export function proposalTahunBaruWaUrl(catatan?: string): string {
   const baris = [
-    "Halo tim Saduli Ragap, saya mewakili talent/sanggar dan tertarik membahas *Konsep Kolaborasi Gema Budaya Nusantara — Tahun Baru 2027*.",
-    catatan?.trim() ? `Nama talent/sanggar dan usulan penampilan: ${catatan.trim()}` : "Mohon jadwal diskusi konsep dan kebutuhan penampilan sanggar.",
+    "Halo Saduli, saya tertarik memesan *Paket Pertunjukan Gema Budaya Nusantara — Tahun Baru 2027* dengan budget Rp7.500.000.",
+    catatan?.trim() ? `Kebutuhan acara: ${catatan.trim()}` : "Mohon informasi ketersediaan tim untuk tanggal dan lokasi acara saya.",
   ];
-  return `${NEMPO_WA_URL}?text=${encodeURIComponent(baris.join("\n"))}`;
+  return `${WHATSAPP_SADULI_TAHUN_BARU.url}?text=${encodeURIComponent(baris.join("\n"))}`;
 }
 
 /** Harga paket pertunjukan dalam rupiah. */

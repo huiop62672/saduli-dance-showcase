@@ -1,6 +1,14 @@
 # Roadmap
 
 ## Proposal Tahun Baru Budaya Garut
+- [x] Perhalus penutup sebagai penawaran penampilan dan konsep untuk klien
+- [x] Hapus slide Dokumentasi & Atribusi, pertahankan publikasi dalam paket
+- [x] Hapus slide Kesepakatan Kreatif
+- [x] Hapus slide Proses Kreatif
+- [x] Hapus slide Alur Kolaborasi
+- [x] Hapus slide Bahan Diskusi dan sesuaikan bahasa proposal untuk klien
+- [x] Tampilkan nomor WhatsApp Saduli 082128028676 dan perbarui tautan kontak
+- [x] Ganti Bali menjadi Tari Kecak dan sesuaikan keterangan Kecak, Rama Sinta, serta Jaipong Kreasi
 - [x] Ganti nama tarian Jawa Barat menjadi Tari Jaipong Kreasi dan verifikasi proposal
 - [x] Ganti nama tarian Jawa Tengah menjadi Tari Rama Sinta, lagu tetap Lestari
 - [x] Ganti lagu Jawa Barat menjadi Manuk Dadali dan cek langsung di proposal
@@ -22,4 +30,4 @@
 ## Lain-lain
 - [ ] Publikasikan aplikasi
 - [x] Tombol preview layar penuh di proposal Tahun Baru
-- [ ] Nomor WA proposal Tahun Baru = Saduli 082128028676
+- [x] Nomor WA proposal Tahun Baru = Saduli 082128028676
